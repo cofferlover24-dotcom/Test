@@ -1,0 +1,1074 @@
+# **DAO — The Vessel System**
+
+**Full mechanics, progression, and Cultivation page integration**
+
+
+
+Design direction confirmed
+
+**The Vessel is a unique spiritual structure belonging to each cultivator.**
+
+
+
+For DAO, the Vessel will not simply be another name for the Dantian. It is a distinct internal cultivation structure that governs how a cultivator receives, stores, refines, circulates, and transforms spiritual energy.
+
+The Dantian, meridians, body, soul, and Dao Heart remain important, but they interact with the Vessel rather than being components that replace it.
+
+This gives us a foundation for individual cultivation identities: two players can follow the same cultivation method and reach the same Realm, yet develop very different Vessels.
+
+The central design principle:
+
+**A cultivator's strength is not determined only by how much Qi they possess, but by the nature of their Vessel and how well they have developed it.**
+
+# **1. What exactly is the Vessel?**
+
+The Vessel is an innate spiritual structure that exists within every cultivator, although it may initially be dormant, undeveloped, or difficult to perceive.
+
+It acts as the central system through which spiritual energy is processed.
+
+Think of it as the cultivator's personal spiritual architecture.
+
+[Analysen | Soulmap](https://images.openai.com/static-rsc-4/xDy-0Ih0QvhSTM0RwpE7-5mKq8nURj80XXB7UCV7U3YscMRhMGT8JMIbB0iJVfciq6M03FRw0nvFOTFkuFMQd4Yy_xXSjIrqTivhauIu2-ezjImjA3qiucIIWXSSD6fqske80IBAOccqlebiY6DaPwlz0ER0jj-E_dD8jlBR1S4?purpose=inline)
+
+[丹道修炼-天之道-弘扬道家文化,传承国学经典](https://images.openai.com/static-rsc-4/7YV2LXaI5Yyw-3qh1L-s_9JTuHxBBaC-PMyTHMSIVPIFdK0Jv0Xqmn_D4hD-acd-k-fZLsw339zxU7prfTfNws8V6Lqk7_daXQCgLGx-D1OT2SDg3bhtaKRdPBByjC4cvvr94WUa2keHyg7XdKSPOhSSFsLIU8huzjvWXetpfX0?purpose=inline)
+
+[丹田を開く | 親との関係に疲れたあなたが、自分らしく生きるためのブログ](https://images.openai.com/static-rsc-4/E2Ht0oKKI_EUgrDRCMPxIWvy_fXEbgAC7_0b2qJUQJ_ySLCmbUErn_BVeSkf-TbrlQ1dhhbHV4wVyQ8r5xaTgrX5xmgO-UGdv3a0MSTe4fEadq8TOKtJqikC5qeCgpBmKk455IGuWlZQorDJu8cEQEv3dGodbImWNFJ5royGqac?purpose=inline)
+
+14
+
+The Vessel has five fundamental responsibilities:
+
+| Responsibility | Description                                       |
+| -------------- | ------------------------------------------------- |
+| Absorption     | Receives spiritual Qi from the environment        |
+| Storage        | Holds accumulated Qi                              |
+| Refinement     | Processes Raw Qi into Refined Qi                  |
+| Circulation    | Coordinates Qi distribution through the meridians |
+| Transformation | Evolves as the cultivator advances through Realms |
+
+The Vessel is not an inventory, equipment slot, or consumable object. It is a permanent character-development system.
+
+## **How the internal systems relate**
+
+We should establish a clear hierarchy so that different cultivation mechanics do not overlap.
+
+# **THE VESSEL**
+
+Central spiritual architecture
+
+**Dantian**
+
+Internal energy reservoir and condensation
+
+**Meridians**
+
+Energy circulation and distribution
+
+**Physical Body**
+
+Physical support and resilience
+
+**Soul**
+
+Spiritual perception and strength
+
+**Dao Heart**
+
+Stability, discipline, and resistance to spiritual deviation
+
+Conceptual relationship. These are connected cultivation systems, not necessarily five physical organs contained inside the Vessel.
+
+The Vessel coordinates these systems, but does not replace their individual attributes.
+
+For example:
+
+- Increasing Dantian capacity improves how much energy can be held.
+- Developing meridians improves circulation.
+- Tempering the body improves its ability to withstand powerful Qi.
+- Strengthening the soul improves spiritual perception and resistance.
+- Improving Dao Heart helps maintain stability during demanding cultivation.
+
+The Vessel determines how effectively these aspects work together.
+
+# **2. Vessel attributes**
+
+Every Vessel has a set of attributes. Some are shared by all cultivators, while others describe its individual nature.
+
+## **Primary attributes**
+
+| Attribute              | Function                                                     |
+| ---------------------- | ------------------------------------------------------------ |
+| Vessel Capacity        | Maximum Qi the Vessel can accommodate                        |
+| Vessel Stability       | Ability to maintain internal energy balance                  |
+| Refinement Efficiency  | Percentage of Raw Qi converted into Refined Qi               |
+| Circulation Efficiency | Effectiveness of distributing Qi through meridians           |
+| Vessel Quality         | Overall grade of the spiritual structure                     |
+| Vessel Resonance       | Compatibility with elements, methods, and spiritual energies |
+
+These attributes should have distinct purposes.
+
+### **Vessel Capacity**
+
+Determines the maximum amount of stored Qi.
+
+Example:
+
+**Vessel Capacity**
+
+## **100,000**
+
+68,450 stored
+
+31,550 remaining
+
+Capacity is not automatically better in every situation. A large Vessel with poor refinement and stability may be less effective than a smaller, well-developed one.
+
+### **Vessel Stability**
+
+Determines how well the Vessel maintains its internal balance.
+
+It becomes especially important when:
+
+- Absorbing large quantities of Qi.
+- Refining impure spiritual energy.
+- Using incompatible cultivation methods.
+- Attempting breakthroughs.
+- Recovering from failed cultivation.
+
+Low stability should not constantly punish normal players. It becomes relevant when they push beyond their Vessel's current limits.
+
+### **Refinement Efficiency**
+
+Determines how much Raw Qi becomes Refined Qi.
+
+For example:
+
+| Raw Qi | Efficiency | Refined Qi |
+| ------ | ---------- | ---------- |
+| 10,000 | 70%        | 7,000      |
+| 10,000 | 85%        | 8,500      |
+| 10,000 | 95%        | 9,500      |
+
+### **Circulation Efficiency**
+
+Determines how effectively refined energy can move through the meridians.
+
+This can affect:
+
+- Technique energy requirements.
+- Qi recovery during combat.
+- Body cultivation efficiency.
+- Energy control.
+- Certain advanced cultivation activities.
+
+### **Vessel Resonance**
+
+Determines how naturally the Vessel interacts with different energies and cultivation methods.
+
+For example, a Fire-resonant Vessel may:
+
+- Refine Fire Qi more efficiently.
+- Have better compatibility with Fire cultivation methods.
+- Unlock certain Fire-related Vessel developments.
+- Experience disadvantages when handling incompatible energy.
+
+Resonance is not the same as Spirit Root. Spirit Root describes the cultivator's elemental aptitude, while Vessel Resonance describes how the spiritual structure processes and responds to energy.
+
+# **3. Vessel Nature — what makes each Vessel unique?**
+
+This is the most important part of the system.
+
+Every player should have a Vessel Nature that influences their long-term cultivation identity.
+
+I recommend separating Vessel identity into three layers:
+
+1. **Vessel Origin:** How the Vessel came to exist.
+2. **Vessel Nature:** Its fundamental spiritual characteristics.
+3. **Vessel Quality:** How well-developed and stable it is.
+
+These should not be confused with the player's Spirit Root, cultivation method, or specialization.
+
+## **3.1 Vessel Origin**
+
+Vessel Origin describes the circumstances under which the player's Vessel awakened.
+
+Possible origins:
+
+| Origin        | Description                                               |
+| ------------- | --------------------------------------------------------- |
+| Innate        | Naturally awakened spiritual structure                    |
+| Tempered      | Developed through extraordinary physical cultivation      |
+| Inherited     | Carries characteristics from an ancestral lineage         |
+| Awakened      | Manifested through a significant spiritual event          |
+| Reconstructed | Rebuilt or transformed after a major cultivation incident |
+
+For the initial game, these can be background classifications rather than five separate character classes.
+
+An origin may provide a small starting trait or unlock a special development opportunity.
+
+## **3.2 Vessel Nature**
+
+Vessel Nature is the defining characteristic of the spiritual structure.
+
+Here are proposed examples:
+
+[丹道修炼-天之道-弘扬道家文化,传承国学经典](https://images.openai.com/static-rsc-4/7YV2LXaI5Yyw-3qh1L-s_9JTuHxBBaC-PMyTHMSIVPIFdK0Jv0Xqmn_D4hD-acd-k-fZLsw339zxU7prfTfNws8V6Lqk7_daXQCgLGx-D1OT2SDg3bhtaKRdPBByjC4cvvr94WUa2keHyg7XdKSPOhSSFsLIU8huzjvWXetpfX0?purpose=inline)
+
+**Primal Vessel**
+
+A balanced structure with no extreme specialization.
+
+- Balanced Qi absorption and refinement.
+- Flexible cultivation method compatibility.
+- Reliable stability.
+
+[大新闻！这本小说终于把《万族之劫》拉下马，问鼎起点热销榜榜首_师兄](https://images.openai.com/static-rsc-4/Qvq8ZsG2IobFamQnnYQgM3FWUAfxuygQDf-dn47wezGdiGZRYc9pirn0AfqVbFlYnSxNldVvd6TIuXNRDqwScvU9_dALCmlQMB5GHHFBsACau3dqLt4mo8bOqLkZq44Q1xbBJyLjDxjvk89I60WuSkZ_rZDxcp0OcetVHphkK14?purpose=inline)
+
+**Crystal Vessel**
+
+A structure naturally suited to storing and preserving refined Qi.
+
+- Higher storage potential.
+- Strong Qi retention.
+- Potentially slower refinement.
+
+[Mục Thần Ký Tập 7 Vietsub HD - Video Dailymotion](https://images.openai.com/static-rsc-4/AuvdbWmmBt7cYA_c4f86r85DRUG7E5Edd895jaNjuhumKVVeasozMor32v98zY6v3lvOmRSYQrPcBAsZSYz8t-poGNb8iBdBSGuovVK4jCaGynuRI7N3x1pGqw3sqTCSc_rbqnYZGiMS7Xf42cF6aPtVQY02wua7xcTwEOAmRpY?purpose=inline)
+
+**Furnace Vessel**
+
+A structure suited to processing and refining spiritual energy.
+
+- Higher refinement efficiency.
+- Better handling of certain impurities.
+- Higher energy demand during intensive refinement.
+
+[《從〈華嚴經〉到本質理論》5](https://images.openai.com/static-rsc-4/HY1k6w0zEa47jE7VT79WfgTsybs1c5UuQy6s5200I8kGeUBPwVE_gMOmOqT6xIkhpzA4wvG3REAIhZUSI7ECmDWHocNUWm4YVBHI7yWmMZBBbtyLMCpwGkATTmL7ffPtdfyhTexbNZv-fLKD80JH0nOKcFVS5u1GZYyc_Uyw4J4?purpose=inline)
+
+**Void Vessel**
+
+An unusual structure that interacts with spatial and unusual spiritual energies.
+
+- Potential for specialized energy interactions.
+- Unusual cultivation opportunities.
+- More demanding stability requirements.
+
+[Search Results for  electricity - Arthub.ai](https://images.openai.com/static-rsc-4/PweEI1A6MQK4sHcwdD3gmB8LWwqIv9-PqMmZNKfTWwZo2BBFY1v6wB-KqNxCP8IqYf-QO8GoRb7OTYq_zMcWSrirbslsjB0uY0_iJjujRj5Eqri_kYDM8AQ7QfcDi8sx95rHkJn9PbbN7argtw5Uv1LNASnmszm0cqVFJb6CV-o?purpose=inline)
+
+**Verdant Vessel**
+
+A structure that naturally resonates with growth and restorative energies.
+
+- Strong Wood Qi compatibility.
+- Potentially improved recovery.
+- Specialized growth-related cultivation opportunities.
+
+These are initial design proposals, not a finalized list.
+
+I would avoid introducing dozens of Vessel Natures immediately. Five to eight well-designed options are enough to create meaningful differences.
+
+## **3.3 Vessel Quality**
+
+Vessel Quality represents the overall condition and development of the structure.
+
+Proposed grades:
+
+| Grade     | Description                        |
+| --------- | ---------------------------------- |
+| Flawed    | Unstable or poorly developed       |
+| Ordinary  | Standard cultivation potential     |
+| Solid     | Reliable and well-formed           |
+| Excellent | Highly developed structure         |
+| Perfect   | Exceptional spiritual architecture |
+
+Vessel Quality is not the same as Vessel Nature.
+
+A Crystal Vessel can be Flawed, Solid, or Perfect.
+
+This distinction is important because players should be able to improve their Vessel without changing their fundamental identity.
+
+**Design rule:** A rare Vessel Nature should not automatically make someone stronger than a player with a well-developed common Vessel.
+
+## **3.4 Vessel Traits**
+
+In addition to its Nature, the Vessel can possess individual traits.
+
+Examples:
+
+| Trait               | Effect                                            |
+| ------------------- | ------------------------------------------------- |
+| Deep Reservoir      | Increased Qi Capacity                             |
+| Pure Circulation    | Improved Refinement Efficiency                    |
+| Stable Foundation   | Improved Vessel Stability                         |
+| Elemental Conduit   | Better affinity with a particular element         |
+| Resilient Structure | Reduced instability from cultivation strain       |
+| Rapid Absorption    | Increased Qi absorption under suitable conditions |
+
+Traits create further variation without requiring a new Vessel Nature for every combination.
+
+Initially, each Vessel could have one defining trait, with additional trait slots unlocked through later Realm advancement.
+
+# **4. Vessel development and evolution**
+
+The Vessel should develop throughout the character's cultivation journey.
+
+It should not be fully upgraded through a simple level-up button.
+
+Instead, it develops through cultivation, breakthroughs, specialized resources, and important milestones.
+
+## **4.1 Development categories**
+
+I recommend five development categories:
+
+| Development   | What improves                         |
+| ------------- | ------------------------------------- |
+| Expansion     | Vessel Capacity                       |
+| Refinement    | Refinement Efficiency and Qi Purity   |
+| Stabilization | Vessel Stability                      |
+| Circulation   | Circulation Efficiency                |
+| Resonance     | Compatibility with spiritual energies |
+
+Each category has its own development progression.
+
+For example, a player may prioritize Expansion and become a high-capacity cultivator, while another prioritizes Refinement and develops extremely pure Qi.
+
+## **4.2 How development works**
+
+Players develop their Vessel through dedicated cultivation activities.
+
+**Expansion**
+
+- Specialized Qi Gathering.
+- Dantian development.
+- Rare spiritual resources.
+- Specific cultivation manuals.
+
+**Refinement**
+
+- Qi Refinement sessions.
+- Alchemy-assisted cultivation.
+- Specialized cultivation methods.
+- Exposure to suitable spiritual environments.
+
+**Stabilization**
+
+- Meditation.
+- Heart cultivation.
+- Meridian development.
+- Stabilization techniques.
+
+**Circulation**
+
+- Meridian training.
+- Qi control exercises.
+- Martial and internal techniques.
+- Advanced cultivation methods.
+
+**Resonance**
+
+- Elemental cultivation.
+- Dao comprehension.
+- Spirit Root development milestones.
+- Rare inheritances and special opportunities.
+
+These activities should have meaningful costs, time requirements, and diminishing returns. The player should not be able to maximize every category immediately.
+
+## **4.3 Vessel Development Points**
+
+I recommend not introducing another freely spendable currency.
+
+Instead, use **Vessel Development Progress** as a progression tracker.
+
+When players complete relevant activities, they earn progress toward specific development milestones.
+
+For example:
+
+**Vessel Development**
+
+**Expansion**
+
+72 / 100
+
+**Refinement**
+
+48 / 100
+
+**Stabilization**
+
+85 / 100
+
+**Circulation**
+
+35 / 100
+
+**Resonance**
+
+20 / 100
+
+Illustrative values. Each track represents development progress, not a currency balance.
+
+When a development milestone is reached, the player can complete the relevant improvement, provided they meet its requirements and pay any required materials or Qi.
+
+This gives the player direction without creating five more currencies.
+
+## **4.4 Vessel evolution through Realms**
+
+The Vessel's form should evolve at major cultivation milestones.
+
+| Realm                     | Vessel Development  |
+| ------------------------- | ------------------- |
+| Mortal Tempering          | Dormant Vessel      |
+| Qi Gathering              | Awakened Vessel     |
+| Foundation Establishment  | Stabilized Vessel   |
+| Golden Core               | Condensed Vessel    |
+| Nascent Soul              | Spiritual Vessel    |
+| Deity Transformation      | Transformed Vessel  |
+| Void Refinement           | Spatial Vessel      |
+| Dao Unity                 | Harmonized Vessel   |
+| Tribulation Transcendence | Transcendent Vessel |
+
+These names are proposed terminology. The important design idea is that every Realm changes the Vessel's capabilities and potentially its visual appearance.
+
+The transformation should be tied to the major breakthrough rather than simply reaching a numerical level.
+
+# **5. Qi management inside the Vessel**
+
+This is where the Vessel connects directly to the existing cultivation loop.
+
+I recommend maintaining two separate Qi quantities.
+
+| Qi Type    | Purpose                                          |
+| ---------- | ------------------------------------------------ |
+| Raw Qi     | Spiritual energy absorbed but not yet refined    |
+| Refined Qi | Purified energy used for cultivation advancement |
+
+The Vessel handles both, but the interface should make their difference obvious.
+
+## **5.1 Qi Gathering**
+
+The player selects:
+
+- Cultivation method.
+- Cultivation location.
+- Elemental focus, if supported by the method.
+- Gathering duration.
+
+The server calculates offline progress.
+
+Example:
+
+**Current Qi Gathering**
+
+Active
+
+Raw Qi generation
+
+**120 / hour**
+
+Location
+
+**Spirit Mountain**
+
+Method
+
+**Basic Heart Method**
+
+Elemental focus
+
+**Neutral**
+
+The Vessel receives the Raw Qi until its available capacity or applicable gathering limit is reached.
+
+A full Vessel should not continue accumulating unlimited energy.
+
+## **5.2 Qi Refinement**
+
+The player can refine Raw Qi into Refined Qi.
+
+Example:
+
+- Raw Qi: 100,000
+- Refinement Efficiency: 85%
+- Refined Qi gained: 85,000
+- Remaining impurity: handled through the existing purity and impurity rules.
+
+We should not turn the remaining 15,000 into another spendable currency.
+
+The system should also distinguish stored Qi from Qi currently being processed.
+
+## **5.3 Qi Purity**
+
+Qi Purity should remain a property of refined energy rather than a separate currency.
+
+It influences:
+
+- Breakthrough preparation.
+- Technique execution.
+- Cultivation stability.
+- Compatibility with certain cultivation methods.
+
+A player with a Furnace Vessel may naturally have an advantage in refinement, but that should not mean all other Vessel types are incapable of achieving high purity.
+
+## **5.4 Vessel strain**
+
+Vessel Strain is a temporary condition caused by pushing the structure beyond its comfortable operating limits.
+
+Possible causes:
+
+- Refining more Qi than the Vessel can safely process.
+- Absorbing incompatible energies.
+- Using unstable cultivation methods.
+- Forcing cultivation during instability.
+- Certain breakthrough failures.
+
+Effects can include:
+
+- Reduced Qi generation.
+- Reduced refinement efficiency.
+- Increased Qi deviation risk.
+- Temporary restrictions on intensive cultivation.
+
+Strain should recover through appropriate recovery activities.
+
+It should not become a permanent damage system that punishes ordinary passive play.
+
+# **6. Vessel limitations and breakthroughs**
+
+The Vessel should be central to Realm advancement.
+
+However, it should not become the only requirement.
+
+A breakthrough should continue using the existing system:
+
+- Refined Qi.
+- Dao Insight.
+- Spirit Root contribution.
+- Dao Heart.
+- Karma.
+- Sect Spirit Vein.
+- Pill Toxicity.
+
+The Vessel contributes through defined attributes rather than replacing the established breakthrough formula.
+
+For example:
+
+| Vessel Attribute  | Breakthrough Relevance                          |
+| ----------------- | ----------------------------------------------- |
+| Capacity          | Determines whether sufficient Qi can be held    |
+| Stability         | Influences breakthrough stability               |
+| Purity/refinement | Supports preparation and reduces certain risks  |
+| Quality           | May unlock special breakthrough opportunities   |
+| Resonance         | May provide method- or element-specific bonuses |
+
+The existing formula remains:
+
+\\[ P = B + I + R + D + K + S - T \\]
+
+Final chance remains clamped between 5% and 95%.
+
+Any Vessel-related contributions should be incorporated into explicitly defined modifiers rather than quietly changing the formula.
+
+## **6.1 Vessel breakthrough requirements**
+
+Before a major breakthrough, the player may need to meet specific Vessel conditions.
+
+Example:
+
+**Foundation Establishment Requirements**
+
+Illustrative requirements
+
+Vessel Capacity
+
+Satisfied
+
+Vessel Stability
+
+Satisfied
+
+Qi Purity
+
+Needs improvement
+
+Meridian Development
+
+Satisfied
+
+Dao Insight
+
+Satisfied
+
+The player should see exactly what is missing.
+
+## **6.2 Failed breakthroughs**
+
+The existing failure consequences remain:
+
+- Lose 30% of current Qi.
+- Lose 8–15 years of lifespan.
+- Lose 10 Dao Heart.
+- Gain temporary Cultivation Instability.
+
+The Vessel may also suffer temporary strain.
+
+I would not make a failed breakthrough permanently reduce Vessel Quality or destroy a Vessel trait. That would create an excessively punishing progression system.
+
+The player can recover and attempt again.
+
+## **6.3 Perfect breakthroughs**
+
+A perfectly prepared breakthrough can provide additional Vessel development.
+
+Potential rewards:
+
+- Increased Vessel Quality progression.
+- A permanent minor Vessel trait.
+- Improved Vessel Stability.
+- A special visual transformation.
+- A unique development opportunity.
+
+These rewards should be tied to preparation and defined achievement conditions, not merely a random high roll.
+
+# **7. Vessel interaction with other cultivation systems**
+
+The Vessel should connect the existing systems together without making them redundant.
+
+| System              | Relationship with Vessel                                                |
+| ------------------- | ----------------------------------------------------------------------- |
+| Spirit Roots        | Determine elemental aptitude and influence resonance                    |
+| Cultivation Methods | Determine how the Vessel gathers and refines Qi                         |
+| Dantian             | Contributes to storage and condensation                                 |
+| Meridians           | Determine circulation and energy distribution                           |
+| Body Cultivation    | Improves physical tolerance for internal energy                         |
+| Soul Cultivation    | Supports spiritual perception and advanced Vessel interactions          |
+| Dao Comprehension   | Unlocks specialized Vessel development and transformations              |
+| Dao Heart           | Supports stability and resistance to deviation                          |
+| Alchemy             | Provides refinement, recovery, and development materials                |
+| Formations          | Improve the external environment during cultivation                     |
+| Sects               | Provide teachings, resources, and specialized development opportunities |
+
+## **Vessel and cultivation specialization**
+
+The five proposed cultivation paths remain intact.
+
+The Vessel should support them differently.
+
+| Specialization      | Potential Vessel development           |
+| ------------------- | -------------------------------------- |
+| Qi Cultivation      | Expansion, Refinement                  |
+| Body Cultivation    | Stability, internal energy tolerance   |
+| Soul Cultivation    | Resonance, spiritual interaction       |
+| Martial Cultivation | Circulation, energy control            |
+| Dao Cultivation     | Resonance, specialized transformations |
+
+This is not a class restriction. Any player can develop any category, but their specialization and Vessel Nature can make certain approaches more efficient.
+
+## **Vessel and Dao Fragments**
+
+Dao Fragments could eventually unlock special Vessel developments.
+
+Examples:
+
+- **Dao of Stillness:** Improved stability during uninterrupted cultivation.
+- **Dao of Rebirth:** Special recovery or reconstruction opportunities.
+- **Dao of Resolve:** Better resistance to cultivation disruption.
+- **Sword Dao:** Specialized circulation patterns for sword techniques.
+
+A Dao Fragment should not automatically grant a huge Vessel upgrade. It can unlock a new development path or a unique passive effect.
+
+## **Vessel and resources**
+
+The Vessel creates useful demand for existing game content.
+
+Examples of potential resource categories:
+
+| Resource             | Possible application                    |
+| -------------------- | --------------------------------------- |
+| Spirit Stones        | Cultivation and refinement              |
+| Spiritual Herbs      | Vessel recovery and stabilization       |
+| Spirit Crystals      | Expansion and resonance development     |
+| Alchemical Pills     | Refinement and recovery                 |
+| Formation Materials  | Cultivation environment improvements    |
+| Ancient Inheritances | Unique Vessel development opportunities |
+
+These are applications to consider, not a commitment to create a separate item for every upgrade.
+
+# **8. Dedicated Cultivation page — UI/UX structure**
+
+I recommend making **Cultivation** a major navigation destination, not a subsection buried inside Character or Inventory.
+
+The page should feel like entering the character's inner world.
+
+The Vessel is the main visual focus. Everything else should provide information or controls related to it.
+
+[侠落：百花杀尽电脑/主机 - TapTap](https://images.openai.com/static-rsc-4/vlJlUedyGBH-Krl2WT-EddwAf43mUAobw6zKGCUHiebRjizHHd3VpQs5m48gYius120xvbRo_C5RMcZZCPLf1vdjIYJK1E-mAkMmxjyr-b7tf2AzsH3lvFGkTu4LUefCNRHM5ggS5KrhpCGkpBm3JR4IoILj-UtLdchcK5b5HPM?purpose=inline)
+
+[【仙路趣谈】万万没想到！为了飞升他们做了那么多事…… - 修仙时代进度爆料 - TapTap 修仙时代论坛](https://images.openai.com/static-rsc-4/8Ad18QM4MLD5iOe-6onjXqLhYh6Ahdo2hXeypMWKCJc9bnKCKyQoZB34fFT1jVnMtN6YnB6o1icEEhxJEPaRElWQNcOlc0xFybDBhTQEwj5US5PkIdRcMuzqGfNtzvDGFmaOiucvkVtOcw7dOC9lbfW5BZxbN7XWN8hbU0Bk24o?purpose=inline)
+
+[我独自飞升成仙 on Steam](https://images.openai.com/static-rsc-4/dhMaXU4Y9gT_y6daPQZ-CRAYxfqbsIef99-fQotXiNKFKV-jKiYXw7inlYHiR7egR6zRpGR3X-A8Lt9B2Hx45mQbVE7TPoFH9OwzUVcrD6QvWrzSdcuIDa4Zj2pjTHFUZvot-x-RxDcFGJQbd06usIA-3ie1QNeWcQ4CJp7HpVc?purpose=inline)
+
+10
+
+## **8.1 Main page structure**
+
+I would divide the page into five areas.
+
+# **Cultivation**
+
+Cultivating
+
+Inner World · Spiritual Development
+
+VESSEL IDENTITY
+
+## **Primal Vessel**
+
+Solid Quality · Awakened
+
+[Storia delle idee - La monade, l'uomo e la libertà](https://images.openai.com/static-rsc-4/AD-cpTSXh3qWUlxHmuA9rvWyCSs8Cg6I5Niv4KXoZvlNLSTOP1dtun4NuE6Cff74GUO_ib243c5_Xd8WeC9PwWXeCzZrouZTiWa80onPh3Ekqq-8V3iW7sXqUlY4__xB1Bh9Bc83PJSPcTBHWhMB2mpAuUf9G3uj-34qLLdyr_E?purpose=inline)
+
+# **68,450 / 100,000**
+
+Stored Refined Qi
+
+Capacity 68.45%31,550 available
+
+Stability
+
+# **92**
+
+Stable
+
+Refinement
+
+# **85%**
+
+Efficiency
+
+Circulation
+
+# **76%**
+
+Efficiency
+
+Resonance
+
+# **Balanced**
+
+Neutral affinity
+
+**Current Activity**
+
+**Qi Gathering**
+
+Active
+
+Method
+
+**Basic Heart Method**
+
+Location
+
+**Spirit Mountain**
+
+Raw Qi generation
+
+**120 / hour**
+
+**Cultivation Sections**
+
+**Vessel**
+
+Nature and development
+
+**Qi Cultivation**
+
+Gather spiritual energy
+
+**Qi Refinement**
+
+Purify accumulated Qi
+
+**Foundation**
+
+Dantian and meridians
+
+**Dao Comprehension**
+
+Insight and Dao
+
+**Heart & Soul**
+
+Spiritual stability
+
+**Breakthrough**
+
+Realm advancement
+
+Illustrative layout, not a final visual design. The Vessel should remain the most prominent element.
+
+## **8.2 Cultivation navigation**
+
+The seven sections should have distinct responsibilities.
+
+| Section           | Main purpose                                        |
+| ----------------- | --------------------------------------------------- |
+| Overview          | Current cultivation status and next milestone       |
+| Vessel            | Vessel identity, attributes, traits and development |
+| Qi Cultivation    | Gathering methods, locations and active sessions    |
+| Qi Refinement     | Refining Raw Qi and improving purity                |
+| Foundation        | Dantian, meridians and physical foundation          |
+| Dao Comprehension | Insight, Dao Intent and Dao Fragments               |
+| Heart & Soul      | Dao Heart and Soul development                      |
+| Breakthrough      | Requirements, preparation and advancement           |
+
+That makes eight sections including Overview.
+
+I would keep Overview as the default landing page and make Vessel the first detailed section.
+
+## **8.3 The dedicated Vessel screen**
+
+This screen deserves more attention than the other cultivation sections.
+
+It should have four primary panels:
+
+**A. Vessel Identity**
+
+- Vessel name and Nature.
+- Origin.
+- Quality.
+- Defining trait.
+- Realm evolution stage.
+
+**B. Vessel Attributes**
+
+- Capacity.
+- Stability.
+- Refinement Efficiency.
+- Circulation Efficiency.
+- Resonance.
+
+**C. Vessel Development**
+
+- Expansion progress.
+- Refinement progress.
+- Stabilization progress.
+- Circulation progress.
+- Resonance progress.
+
+**D. Vessel History**
+
+A record of significant events:
+
+- Initial awakening.
+- Vessel evolution.
+- Quality improvements.
+- New traits.
+- Major transformations.
+- Recovery from serious instability.
+
+This history makes the Vessel feel like a persistent part of the character rather than a collection of statistics.
+
+## **8.4 The Vessel visual**
+
+The central artwork should evolve with the player's progress.
+
+I recommend:
+
+- A circular spiritual core.
+- Animated or layered energy currents.
+- Different colors based on Vessel Nature and elemental resonance.
+- Visible structural changes as the Vessel develops.
+- A restrained glow indicating stability.
+- A visual warning when the Vessel is strained.
+
+Avoid making it look like a generic mana orb. It should feel like a personal inner world.
+
+The visual should also have different states:
+
+| State     | Visual treatment                         |
+| --------- | ---------------------------------------- |
+| Dormant   | Dim, almost inactive                     |
+| Gathering | Energy flowing inward                    |
+| Refining  | Energy circulating and condensing        |
+| Stable    | Smooth, consistent energy flow           |
+| Strained  | Irregular movement and subtle fractures  |
+| Evolving  | Expanding rings and major transformation |
+
+# **9. Important UX decisions**
+
+There are a few things I would deliberately avoid.
+
+**Do not put every cultivation number on the main screen.** The Overview should show the important information. Detailed attributes belong in the Vessel section.
+
+**Do not make every Vessel development require manual clicking.** Passive progress should remain meaningful. The player should make decisions about development, not repeatedly press buttons to claim tiny amounts of progress.
+
+**Do not make Vessel Nature a permanent power ranking.** Rare does not automatically mean superior.
+
+**Do not make the Vessel dependent on expensive consumables.** Resources should improve or accelerate development, not become the only way to progress.
+
+**Do not make the Vessel a separate class system.** It should influence how the player cultivates, not prevent them from exploring other paths.
+
+**Do not create redundant attributes.** Vessel Stability, Dao Heart, Qi Purity, and Foundation Quality must remain separate concepts with separate functions.
+
+# **10. Proposed mechanical rules**
+
+To make the system implementable, I recommend these rules.
+
+| Rule               | Design decision                                          |
+| ------------------ | -------------------------------------------------------- |
+| Vessel ownership   | Every character has one permanent Vessel                 |
+| Vessel Nature      | Determines innate characteristics                        |
+| Vessel Quality     | Developable through cultivation                          |
+| Vessel Traits      | Permanent or unlockable characteristics                  |
+| Vessel Capacity    | Limits stored Qi                                         |
+| Raw Qi             | Must be refined before being used for normal advancement |
+| Refinement         | Uses Vessel Refinement Efficiency                        |
+| Stability          | Influences strain and cultivation risk                   |
+| Development        | Five separate progression tracks                         |
+| Realm evolution    | Major breakthroughs transform the Vessel                 |
+| Vessel replacement | Not normally possible                                    |
+| Vessel recovery    | Temporary damage and instability are recoverable         |
+
+## **Recommended formulas**
+
+These are initial implementation formulas, not final balance values.
+
+**1. Qi storage**
+
+\\[ Q\_{\text{stored}}\leq Q\_{\text{capacity}} \\]
+
+**2. Qi refinement**
+
+\\[ Q\_{\text{refined}}=Q\_{\text{raw}}\times E\_{\text{refinement}} \\]
+
+**3. Qi gathering**
+
+\\[ Q\_{\text{gathered}}=Q\_{\text{base}}\times L\times M\times R\times S \\]
+
+Where:
+
+- \\(L\\) = Location modifier
+- \\(M\\) = Cultivation method modifier
+- \\(R\\) = Spirit Root compatibility
+- \\(S\\) = Other applicable situational modifiers
+
+**4. Vessel strain**
+
+Strain should be calculated from excessive energy processing, incompatibility, and unstable cultivation conditions. It should not increase simply because the player has a large amount of stored Qi.
+
+For example, refining beyond a safe processing threshold could increase strain.
+
+**5. Vessel development**
+
+Development progress should depend on the relevant activity and its quality. A player should not be able to max every development track by repeatedly performing one activity.
+
+# **11. MVP implementation scope**
+
+I would not implement every Vessel feature immediately.
+
+The Vessel is a major system, so it should be built in layers.
+
+**Phase 1 — Core Vessel**
+
+MVP
+
+- One Vessel per character.
+- Vessel Nature selection or generation.
+- Vessel Quality.
+- Qi Capacity.
+- Vessel Stability.
+- Refinement Efficiency.
+- Qi Gathering integration.
+- Qi Refinement integration.
+- Dedicated Vessel page.
+- Basic Realm evolution.
+
+  **Phase 2 — Vessel Development**
+- Five development tracks.
+- Vessel Traits.
+- Circulation Efficiency.
+- Vessel Resonance.
+- Development materials.
+- More detailed visual states.
+
+  **Phase 3 — Advanced Vessel Mechanics**
+- Rare Vessel Natures.
+- Inherited and reconstructed Vessels.
+- Special Dao Fragment interactions.
+- Advanced Vessel transformations.
+- Unique cultivation opportunities.
+
+  **Phase 4 — World Integration**
+- NPC Vessel identities.
+- Sect-specific Vessel teachings.
+- Vessel-related quests and inheritances.
+- Rare resources and discoveries.
+- Specialized cultivation events.
+
+## **Initial data structure**
+
+For implementation, the Vessel should be stored as part of the character's persistent cultivation data.
+
+A conceptual structure:
+
+```
+interface CultivationVessel {
+  id: string;
+  nature: string;
+  origin: string;
+  quality: string;
+
+  realmEvolution: string;
+
+  capacity: number;
+  rawQi: number;
+  refinedQi: number;
+
+  stability: number;
+  refinementEfficiency: number;
+  circulationEfficiency: number;
+  resonance: Record<string, number>;
+
+  traits: string[];
+
+  development: {
+    expansion: number;
+    refinement: number;
+    stabilization: number;
+    circulation: number;
+    resonance: number;
+  };
+
+  strain: number;
+  state: "dormant" | "stable" | "strained" | "evolving";
+}
+```
+
+This is a conceptual model. The final database should also store development history, timestamps, progression limits, and relevant activity records. All calculations and state changes should be server-authoritative.
+
+# **12. Final design direction**
+
+I would establish the following as DAO's official Vessel design principles:
+
+1. Every cultivator possesses a unique spiritual Vessel.
+2. The Vessel has an Origin, Nature, Quality, and Traits.
+3. The Vessel is responsible for spiritual energy processing and coordination.
+4. The Dantian and Meridians remain distinct internal cultivation systems.
+5. The Vessel develops through five progression paths: Expansion, Refinement, Stabilization, Circulation, and Resonance.
+6. Its Nature influences cultivation advantages but does not determine a player's ultimate strength.
+7. Major Realm breakthroughs transform the Vessel.
+8. Vessel development is integrated with Qi, Dao, Body, Soul, and Heart cultivation.
+9. The Cultivation page gives the Vessel its own dedicated screen and prominent visual representation.
+10. Vessel failure and instability create meaningful setbacks, but never permanently destroy character progression.
+
+**One additional design recommendation:** Make the Vessel one of the defining character identity systems in DAO, alongside Spirit Roots, cultivation specialization, and Dao Intent.
+
+That gives players three different dimensions of identity:
+
+- **Spirit Root:** What spiritual energies they are naturally compatible with.
+- **Vessel:** How their internal spiritual structure processes those energies.
+- **Dao:** What principles and paths they pursue.
+
+Together, these create much more interesting cultivators than simply assigning everyone a cultivation class.
+
+The next logical step is to turn this into a complete, implementation-ready **Vessel System GDD**, including the full Nature and Trait catalogue, attribute scaling by Realm, development requirements, balancing tables, UI states, and database rules.

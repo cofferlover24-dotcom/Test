@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#152B25" />
+      <stop offset="65%" stop-color="#0E1A17" />
+      <stop offset="100%" stop-color="#090F0E" />
+    </radialGradient>
+    <linearGradient id="jade-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9DE0CA" />
+      <stop offset="100%" stop-color="#3C8D7B" />
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5DFAA" />
+      <stop offset="100%" stop-color="#B88E46" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg-glow)" />
+  <circle cx="256" cy="256" r="186" fill="none" stroke="url(#gold-grad)" stroke-width="6" stroke-opacity="0.72" />
+  <circle cx="256" cy="256" r="164" fill="none" stroke="#78C2AD" stroke-width="2.5" stroke-opacity="0.38" stroke-dasharray="18 10" />
+  <!-- Stylized Sacred Lotus Petals -->
+  <path d="M256 122 C288 168, 294 218, 256 266 C218 218, 224 168, 256 122 Z" fill="url(#jade-grad)" fill-opacity="0.92" />
+  <path d="M256 268 C210 242, 166 206, 152 162 C192 174, 232 212, 256 268 Z" fill="#59A892" fill-opacity="0.82" />
+  <path d="M256 268 C302 242, 346 206, 360 162 C320 174, 280 212, 256 268 Z" fill="#59A892" fill-opacity="0.82" />
+  <path d="M256 286 C198 286, 142 266, 118 232 C164 236, 214 254, 256 286 Z" fill="#3E8271" fill-opacity="0.75" />
+  <path d="M256 286 C314 286, 370 266, 394 232 C348 236, 298 254, 256 286 Z" fill="#3E8271" fill-opacity="0.75" />
+  <!-- Lower Dantian Pearl -->
+  <circle cx="256" cy="316" r="38" fill="#0B1513" stroke="url(#gold-grad)" stroke-width="5" />
+  <circle cx="256" cy="316" r="22" fill="url(#jade-grad)" fill-opacity="0.88" />
+  <circle cx="256" cy="316" r="7" fill="#FFF3C9" />
+</svg>

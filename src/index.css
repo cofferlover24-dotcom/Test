@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="jade-dynasty"] {
+  --dao-bg-primary: #0a0f0e;
+  --dao-bg-secondary: #101715;
+  --dao-surface: #141e1b;
+  --dao-surface-elevated: #1a2723;
+  --dao-surface-hover: #20302b;
+  --dao-text-primary: #ece7da;
+  --dao-text-secondary: #a4b1a9;
+  --dao-text-muted: #6e7d75;
+  --dao-accent-primary: #3b8c74;
+  --dao-accent-primary-soft: rgba(59, 140, 116, 0.14);
+  --dao-accent-secondary: #b99552;
+  --dao-accent-secondary-soft: rgba(185, 149, 82, 0.14);
+  --dao-border: #25342f;
+  --dao-border-strong: #3a4f47;
+  --dao-border-ornament: rgba(185, 149, 82, 0.42);
+  --dao-success: #4ea885;
+  --dao-warning: #c88e3b;
+  --dao-danger: #ba4d45;
+  --dao-info: #5889a6;
+  --dao-disabled-bg: #111614;
+  --dao-disabled-text: #4d5953;
+}
+
+[data-theme="celestial-night"] {
+  --dao-bg-primary: #090d14;
+  --dao-bg-secondary: #0f1520;
+  --dao-surface: #141d2c;
+  --dao-surface-elevated: #1b2638;
+  --dao-surface-hover: #223046;
+  --dao-text-primary: #eaeef5;
+  --dao-text-secondary: #9aa7bd;
+  --dao-text-muted: #66748c;
+  --dao-accent-primary: #3d8f9e;
+  --dao-accent-primary-soft: rgba(61, 143, 158, 0.15);
+  --dao-accent-secondary: #c2a76b;
+  --dao-accent-secondary-soft: rgba(194, 167, 107, 0.14);
+  --dao-border: #233044;
+  --dao-border-strong: #374a66;
+  --dao-border-ornament: rgba(194, 167, 107, 0.42);
+  --dao-success: #48a28b;
+  --dao-warning: #cb9442;
+  --dao-danger: #be514d;
+  --dao-info: #5d92c2;
+  --dao-disabled-bg: #0e131d;
+  --dao-disabled-text: #4a5568;
+}
+
+[data-theme="ancient-imperial"] {
+  --dao-bg-primary: #110d0b;
+  --dao-bg-secondary: #191310;
+  --dao-surface: #211915;
+  --dao-surface-elevated: #2a201b;
+  --dao-surface-hover: #342822;
+  --dao-text-primary: #f0e7d8;
+  --dao-text-secondary: #b5a694;
+  --dao-text-muted: #7c6f61;
+  --dao-accent-primary: #a84740;
+  --dao-accent-primary-soft: rgba(168, 71, 64, 0.16);
+  --dao-accent-secondary: #c49b52;
+  --dao-accent-secondary-soft: rgba(196, 155, 82, 0.14);
+  --dao-border: #362a23;
+  --dao-border-strong: #513f35;
+  --dao-border-ornament: rgba(196, 155, 82, 0.46);
+  --dao-success: #5b9972;
+  --dao-warning: #cd923d;
+  --dao-danger: #c44f47;
+  --dao-info: #6d8ca3;
+  --dao-disabled-bg: #16110e;
+  --dao-disabled-text: #5d5147;
+}
+
+[data-theme="mystic-violet"] {
+  --dao-bg-primary: #0d0a13;
+  --dao-bg-secondary: #14101d;
+  --dao-surface: #1b1627;
+  --dao-surface-elevated: #231c33;
+  --dao-surface-hover: #2c2440;
+  --dao-text-primary: #edeaf5;
+  --dao-text-secondary: #a49cb8;
+  --dao-text-muted: #716885;
+  --dao-accent-primary: #7f66b5;
+  --dao-accent-primary-soft: rgba(127, 102, 181, 0.16);
+  --dao-accent-secondary: #bc9a5e;
+  --dao-accent-secondary-soft: rgba(188, 154, 94, 0.14);
+  --dao-border: #2e2640;
+  --dao-border-strong: #463a61;
+  --dao-border-ornament: rgba(188, 154, 94, 0.42);
+  --dao-success: #52a183;
+  --dao-warning: #c98f40;
+  --dao-danger: #c05258;
+  --dao-info: #688fc2;
+  --dao-disabled-bg: #120e19;
+  --dao-disabled-text: #534b66;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--dao-bg-primary);
+    color: var(--dao-text-primary);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    letter-spacing: 0.01em;
+  }
+
+  .font-brand {
+    font-family: "Cinzel", Georgia, serif;
+    letter-spacing: 0.18em;
+  }
+
+  .font-hanzi {
+    font-family: Georgia, serif;
+  }
+
+  .font-data {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--dao-accent-secondary);
+    outline-offset: 2px;
+  }
+}
+
+.dao-hairline-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--dao-border) 18%,
+    var(--dao-border-ornament) 50%,
+    var(--dao-border) 82%,
+    transparent 100%
+  );
+  opacity: 0.7;
+}
+
+.dao-dotted-divider {
+  border-top: 1px dotted var(--dao-border-strong);
+  opacity: 0.65;
+}
+
+.dao-painting-mask {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+@keyframes dao-wave-front {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(-120px);
+  }
+}
+
+@keyframes dao-wave-back {
+  0% {
+    transform: translateX(-120px);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+@keyframes dao-mote-rise {
+  0% {
+    transform: translateY(18px) scale(0.8);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateY(-48px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.dao-liquid-front {
+  animation: dao-wave-front 4.8s linear infinite;
+}
+
+.dao-liquid-back {
+  animation: dao-wave-back 7.2s linear infinite;
+}
+
+.dao-liquid-mote {
+  animation: dao-mote-rise 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

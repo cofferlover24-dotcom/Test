@@ -1,0 +1,1240 @@
+# **DAO — Finalized Cultivation System**
+
+
+
+Core game system
+
+Hybrid progression
+
+
+
+**Design decisions locked in:**
+
+- **Progression:** Hybrid — passive cultivation combined with active gameplay and meaningful decisions.
+- **Cultivation paths:** Hybrid — every cultivator shares a common foundation, then develops specialized cultivation paths.
+- **Breakthrough failure:** Meaningful — failure has real consequences, but players can recover and continue progressing.
+
+My recommendation is to establish cultivation as DAO's primary character progression system, with every other major gameplay system feeding into it.
+
+The system should follow one fundamental philosophy:
+
+> A cultivator does not become powerful simply by accumulating spiritual energy. They must absorb it, refine it, understand it, strengthen their foundation and ultimately prove themselves worthy of advancing.
+
+This means DAO will have a continuous cultivation cycle, but the actual experience changes as players progress through the Nine Realms.
+
+# **1. Core system architecture**
+
+Cultivation will consist of seven interconnected systems.
+
+## **The Seven Cultivation Systems**
+
+**01**
+
+**Qi Cultivation**
+
+Absorb and accumulate spiritual energy.
+
+activity
+
+**02**
+
+**Qi Refinement**
+
+Purify energy and improve its quality.
+
+foundation
+
+**03**
+
+**Foundation Development**
+
+Strengthen the Dantian, meridians and physical body.
+
+foundation
+
+**04**
+
+**Dao Comprehension**
+
+Develop Insight, Dao Intent and specialized understanding.
+
+progression
+
+**05**
+
+**Heart & Soul Cultivation**
+
+Maintain mental stability and develop spiritual strength.
+
+foundation
+
+**06**
+
+**Cultivation Specialization**
+
+Develop a unique cultivation philosophy and build.
+
+progression
+
+**07**
+
+**Realm Advancement**
+
+Prepare for and overcome cultivation bottlenecks.
+
+milestone
+
+These systems are not seven separate currencies or seven mandatory activities every day.
+
+They are different aspects of character development.
+
+A player can spend most of their time gathering Qi, then dedicate time to refining their foundation or exploring for Insight when needed.
+
+# **2. The primary cultivation loop**
+
+The finalized loop will work as follows:
+
+The player can interrupt this cycle whenever they want.
+
+For example, they can stop gathering Qi and explore, participate in sect activities, craft equipment or engage in PvP.
+
+Their cultivation progression remains connected to those activities.
+
+# **3. Qi cultivation system**
+
+[Neidan: Taoist Internal Alchemy, Practice & Ultimate Goal  – Longhu Mountain Store](https://images.openai.com/static-rsc-4/D6SzoUtWojmsCY2We5RtBFXOw47L2pSz6VaYVS2P84V2FrhInRx2CHFkv6j9JWmdm4MGmf7hN2lOTNKGb536dp_BQ5s4XdofCDSXDS1DcgoywZkwoN9o8wRallJDhwlbsz8qovzIJPeYX8pvZNNyK9tIPhbpkJDHI74iyqJV3CA?purpose=inline)
+
+[longhumountain.com](https://longhumountain.com/blogs/introduction-to-taoism-q-a/what-is-internal-alchemy-%E5%86%85%E4%B8%B9?utm_source=chatgpt.com)
+
+Primary passive progression
+
+Qi cultivation is the main way to accumulate energy.
+
+Players select a cultivation method, location and focus.
+
+### **3.1 Cultivation methods**
+
+Cultivation methods determine how efficiently and in what manner a player absorbs spiritual energy.
+
+Each method has its own characteristics.
+
+| Method                | Characteristics                    |
+| --------------------- | ---------------------------------- |
+| Azure Cloud Scripture | Balanced Qi absorption             |
+| Crimson Flame Manual  | Fire Qi specialization             |
+| Verdant Wood Sutra    | Wood Qi absorption and recovery    |
+| Iron Mountain Canon   | Body-oriented cultivation          |
+| Silent Moon Scripture | Mental stability and comprehension |
+
+Methods can have:
+
+- Qi absorption modifiers.
+- Elemental compatibility.
+- Refinement efficiency.
+- Special passive effects.
+- Cultivation restrictions.
+- Realm requirements.
+
+Methods should be obtainable through sects, NPCs, exploration, inheritances and trading.
+
+### **3.2 Cultivation locations**
+
+The location determines the available environmental benefits.
+
+| Location              | Main advantage                    |
+| --------------------- | --------------------------------- |
+| Ordinary Cave         | Stable, accessible cultivation    |
+| Spirit Mountain       | Increased Qi density              |
+| Sect Spirit Vein      | Sect-related cultivation bonuses  |
+| Ancient Spirit Ground | Rare elemental opportunities      |
+| Secret Realm          | Special cultivation opportunities |
+
+Each location can have different elemental Qi distributions.
+
+For example, a Fire Spirit Root cultivator should benefit more from a location rich in Fire Qi.
+
+### **3.3 Cultivation focus**
+
+While cultivating, players select one primary focus:
+
+- Qi Gathering.
+- Qi Refinement.
+- Dao Comprehension.
+- Body Tempering.
+- Heart Cultivation.
+
+The selected focus determines how the cultivation activity distributes its progression.
+
+For the initial implementation, Qi Gathering should be the primary passive activity. Other focuses can be expanded as the player advances.
+
+### **3.4 Qi generation formula**
+
+The proposed calculation is:
+
+\\[ Q_g=B_q \times L \times M \times R \times S \\]
+
+Where:
+
+- \\(B_q\\): Base Qi generation.
+- \\(L\\): Location multiplier.
+- \\(M\\): Cultivation method multiplier.
+- \\(R\\): Spirit Root compatibility.
+- \\(S\\): Other situational modifiers.
+
+The formula should be additive or multiplicative in carefully controlled stages to prevent excessive stacking.
+
+### **3.5 Offline cultivation**
+
+Cultivation continues while the player is offline.
+
+The server records the cultivation start time, selected setup and relevant modifiers.
+
+When the player returns, the server calculates the accumulated progress.
+
+Rules:
+
+1. Cultivation continues without requiring an active browser session.
+2. Players have a configurable offline accumulation limit.
+3. Changing cultivation methods requires an active player decision.
+4. Expired or interrupted activities resolve according to their defined rules.
+5. Players cannot receive overlapping rewards from multiple simultaneous cultivation activities.
+
+This is important for a PBBG: the game should reward returning players, not demand constant attention.
+
+# **4. Qi refinement and energy quality**
+
+[丹田を開く | 親との関係に疲れたあなたが、自分らしく生きるためのブログ](https://images.openai.com/static-rsc-4/E2Ht0oKKI_EUgrDRCMPxIWvy_fXEbgAC7_0b2qJUQJ_ySLCmbUErn_BVeSkf-TbrlQ1dhhbHV4wVyQ8r5xaTgrX5xmgO-UGdv3a0MSTe4fEadq8TOKtJqikC5qeCgpBmKk455IGuWlZQorDJu8cEQEv3dGodbImWNFJ5royGqac?purpose=inline)
+
+[ameblo.jp](https://ameblo.jp/redsoysauce/entry-12920621004.html?utm_source=chatgpt.com)
+
+Gathering Qi gives players energy. Refinement turns that energy into something useful for higher cultivation.
+
+I recommend maintaining two separate values.
+
+| Resource   | Description                                      |
+| ---------- | ------------------------------------------------ |
+| Raw Qi     | Unrefined spiritual energy                       |
+| Refined Qi | Purified energy used for cultivation advancement |
+
+### **4.1 Refinement process**
+
+Players convert Raw Qi into Refined Qi.
+
+\\[ RefinedQi=RawQi \times RefinementEfficiency \\]
+
+For example:
+
+- Raw Qi: 100,000
+- Refinement efficiency: 85%
+- Refined Qi: 85,000
+
+The remaining energy is lost through refinement.
+
+Refinement efficiency can improve through:
+
+- Cultivation method quality.
+- Meridian development.
+- Dantian development.
+- Special constitutions.
+- Cultivation formations.
+- Temporary environmental bonuses.
+
+### **4.2 Qi purity**
+
+I would introduce a Qi Purity rating as a property of the cultivator's refined energy rather than another currency.
+
+Purity represents how well the player controls and refines their energy.
+
+Higher purity can provide:
+
+- Better breakthrough preparation.
+- More efficient technique execution.
+- Improved cultivation stability.
+- Better compatibility with advanced cultivation methods.
+
+Qi quantity and purity must remain separate.
+
+A player with enormous Qi reserves should not automatically be a better cultivator than someone with a smaller but more refined foundation.
+
+### **4.3 Elemental Qi**
+
+The five elemental affinities remain:
+
+- Wood
+- Fire
+- Earth
+- Metal
+- Water
+
+Players can absorb elemental Qi according to their Spirit Root compatibility.
+
+Elemental Qi is primarily a specialization and technique-development system. It should not require players to maintain five completely separate energy bars.
+
+Elemental compatibility should affect cultivation efficiency, technique interactions and certain breakthroughs.
+
+# **5. Foundation development**
+
+[Daoist Meditation: Inner Alchemy & Microcosmic Orbit  – Nicole's ritual universe](https://images.openai.com/static-rsc-4/4eH9u14VRjSIIYNDB9WqJjhmEPZJi71fo7SLl6XkXDfHw2Y0I6jCU-ACu2OXSEMZVwH_ZhmXwaDUGth3sq194_OG0GipOus5hZ1QrW765zLQhkRq65wXTC2rQP9xcQ80j41gVO0SoluWC4Eyj6CFw36IgYjz5AXKlmrVaSh0nVg?purpose=inline)
+
+[mysticryst.com](https://mysticryst.com/blogs/the-mystic-journal/daoist-meditation-inner-alchemy-microcosmic-orbit?utm_source=chatgpt.com)
+
+This system represents the physical and internal structure of the cultivator.
+
+It is what separates someone who merely gathers energy from someone who can actually control increasingly powerful cultivation.
+
+I'd divide foundation development into four components.
+
+### **5.1 Dantian**
+
+The Dantian stores and regulates the cultivator's Qi.
+
+Progression includes:
+
+- Dantian capacity.
+- Dantian stability.
+- Energy compression.
+- Energy circulation.
+
+Dantian development becomes particularly important during Foundation Establishment and Golden Core.
+
+### **5.2 Meridians**
+
+Meridians regulate the movement of Qi throughout the body.
+
+Progression includes:
+
+- Meridian capacity.
+- Circulation efficiency.
+- Meridian resilience.
+- Energy control.
+
+Meridian damage can result from severe cultivation failures or dangerous techniques.
+
+### **5.3 Body cultivation**
+
+Physical cultivation develops the cultivator's body independently of their Qi progression.
+
+Possible attributes:
+
+| Attribute    | Effect                       |
+| ------------ | ---------------------------- |
+| Strength     | Physical attack power        |
+| Vitality     | Health and survivability     |
+| Endurance    | Stamina and resistance       |
+| Constitution | Physical resilience          |
+| Recovery     | Physical recovery efficiency |
+
+Body cultivation should eventually support a dedicated martial build.
+
+### **5.4 Foundation quality**
+
+I recommend introducing a Foundation Quality grade for significant milestones.
+
+For example:
+
+| Quality   | General description                |
+| --------- | ---------------------------------- |
+| Flawed    | Unstable or poorly developed       |
+| Ordinary  | Standard foundation                |
+| Solid     | Well-developed foundation          |
+| Excellent | Highly refined foundation          |
+| Perfect   | Exceptional cultivation foundation |
+
+This should be earned through cultivation quality, preparation and milestone achievements.
+
+It should not be a random loot-box-style roll.
+
+Higher-quality foundations can provide permanent but balanced advantages.
+
+Importantly, players should be able to improve a weak foundation through later cultivation rather than being permanently punished for early mistakes.
+
+# **6. Dao comprehension and Insight**
+
+[五本值得追读的高武玄幻连载小说，主角纵横世间，走向无敌之路！\_爽文_世界_字数](https://images.openai.com/static-rsc-4/BGG2tglxeDJvk1xKMtAs87NjyV4uS0DFfv8KpOTxQwZuJKNrpb9MOKX6mIx13c1EGguG3CqsowakCLVNA3QJZJLNMoShDfFOLHIfbYqmL-or-Zgh80wS-rforpRg1RnQaBacMFDcMUJWbPqKgXyrAfZOoFGo3dZpqXWbXOYpngA?purpose=inline)
+
+[sohu.com](https://www.sohu.com/a/810870032_121698175?utm_source=chatgpt.com)
+
+Insight is the player's understanding of cultivation and the world.
+
+It is not generated primarily through passive Qi gathering.
+
+Instead, it comes from experiencing the world and developing knowledge.
+
+### **Sources of Insight**
+
+| Activity        | Insight opportunity           |
+| --------------- | ----------------------------- |
+| Dao Meditation  | Gradual comprehension         |
+| Manual Study    | Learn cultivation principles  |
+| Exploration     | Discover ancient knowledge    |
+| Combat          | Understand martial techniques |
+| Fate Events     | Develop personal philosophy   |
+| Sect Activities | Learn sect-specific teachings |
+| Secret Realms   | Discover rare Dao knowledge   |
+
+### **6.1 Dao comprehension**
+
+Players should be able to pursue different areas of understanding.
+
+I'd initially establish five broad disciplines:
+
+1. Sword Dao.
+2. Elemental Dao.
+3. Body Dao.
+4. Soul Dao.
+5. Heavenly Dao.
+
+Each discipline has its own progression and unlockable abilities.
+
+These disciplines should eventually connect with the martial arts and cultivation specialization systems.
+
+### **6.2 Dao Intent**
+
+Your existing three axes remain:
+
+| Axis   | Spectrum             |
+| ------ | -------------------- |
+| First  | Mercy ↔ Ruthlessness |
+| Second | Order ↔ Freedom      |
+| Third  | Bond ↔ Detachment    |
+
+Fate Events and player decisions influence these axes.
+
+Dao Intent should affect:
+
+- Dao Fragment unlocks.
+- Specific cultivation bonuses.
+- Certain technique requirements.
+- NPC and sect interactions.
+- Some breakthrough modifiers.
+
+Players should not be forced to maintain a morally neutral character.
+
+The intention is to make their choices matter.
+
+### **6.3 Dao Fragments**
+
+Dao Fragments are permanent progression unlocks associated with comprehension and personal philosophy.
+
+They can provide specialized bonuses and abilities.
+
+For example:
+
+- Dao of Stillness: Improves uninterrupted meditation.
+- Dao of the Sword: Improves sword-related techniques.
+- Dao of Resolve: Improves mental stability.
+- Dao of Rebirth: Improves recovery-related cultivation.
+
+Your existing Dao Heart and Intent mechanics will determine how these fragments are accessed.
+
+# **7. Heart and Soul cultivation**
+
+[丹道修炼必知：初学打坐，盘坐时腿麻的对策！](https://images.openai.com/static-rsc-4/iIpUJFlacZPqAnKfu8XKHJAwLp9ddu9Tt-3C_UUId0olznCfm_p2NtyWs2mdpPwlpDXtWGdL7NVRjLuKcT8AUupbCsljFao-xY0wJpwasCSY2mQmwUySby8vHXavYrLKjD6IaqXNwBr42In_r2v7V0klF2l-fLRvwtC_V_0PUVQ?purpose=inline)
+
+[binshaogg.com](https://www.binshaogg.com/xiulian/195.html?utm_source=chatgpt.com)
+
+This is where the existing Dao Heart resource becomes especially important.
+
+I'd separate three concepts:
+
+| Concept       | Function                          |
+| ------------- | --------------------------------- |
+| Dao Heart     | Mental stability and discipline   |
+| Soul Strength | Spiritual power and resistance    |
+| Dao Intent    | Personal philosophy and alignment |
+
+### **Dao Heart**
+
+Dao Heart remains a 0–100 value.
+
+It influences:
+
+- Breakthrough preparation.
+- Resistance to Qi deviation.
+- Deep Seclusion stability.
+- Certain Dao abilities.
+
+When Dao Heart falls below 20, the existing codex's increased Qi deviation risk applies.
+
+### **Soul Strength**
+
+Soul Strength is a character attribute, not a currency.
+
+It can influence:
+
+- Soul-related abilities.
+- Spiritual perception.
+- Resistance to mental effects.
+- Advanced soul cultivation.
+
+### **Recovery**
+
+Players can recover through:
+
+- Meditation.
+- Heart cultivation.
+- Certain medicines.
+- Rest and recovery activities.
+- Specialized techniques.
+
+I would avoid making every normal cultivation session consume Dao Heart. It should primarily be affected by meaningful strain, failure and specific activities.
+
+# **8. Hybrid cultivation paths**
+
+Core identity decision
+
+This is one of the most important decisions for DAO.
+
+I recommend that all players share the same fundamental cultivation foundation, but gradually develop unique specializations.
+
+This prevents the game from becoming unnecessarily complicated during the early stages.
+
+It also avoids forcing players to choose an irreversible class at character creation.
+
+## **8.1 Shared foundation**
+
+Every cultivator develops:
+
+- Qi.
+- Dantian.
+- Meridians.
+- Body.
+- Dao Heart.
+- Soul.
+- Dao Comprehension.
+
+These are the universal foundations.
+
+## **8.2 Specialized cultivation**
+
+Once players establish sufficient cultivation, they can begin specializing.
+
+I'd introduce five major cultivation paths.
+
+[丹田内气功之通小周天，补充人体的真元之气！\_意念_全身_尾闾](https://images.openai.com/static-rsc-4/UU46VadPlgzlR0-48f0IWQJz53bSGS7BcNkcC4ttTSP2hD0qV7S4SpGD7vADbtjgewHG4cx5fbO3MmUzrjK0cx1wSZA0B53R5UzoRQ34QHxXNW0p7D0aNbs1mJKfr615EwaJE2ezek9mJ52X4VRDeAWtQ5jwQqKIv0fPibARNvA?purpose=inline)
+
+**1. Qi Cultivation**
+
+Focus: Spiritual energy manipulation.
+
+- Qi capacity and efficiency.
+- Elemental techniques.
+- Energy attacks.
+- Advanced Qi refinement.
+
+Ideal for versatile spellcasters and energy-focused cultivators.
+
+[롤 전적 검색 - 딥롤 | DEEPLOL.GG](https://images.openai.com/static-rsc-4/y0YI8mQdnYv5jHgjb1S67ZHKPuGa5YAaN6gAzgKyWrV30LfhFp45uDgGBpBtafOW54b2A_qFs94Ad_7iemq7vZbvkcjkUp0Ouq91_iyz835ivoeRZLWDudJPqfJHkHs-VA4atRT9D08gxV6zhnETzk4kIrwdyxpckL1Kc0QxFNc?purpose=inline)
+
+**2. Body Cultivation**
+
+Focus: Physical perfection.
+
+- Strength and vitality.
+- Physical resistance.
+- Body tempering.
+- Close-combat techniques.
+
+Ideal for durable frontline fighters.
+
+['Spiritual Lotus Flower' Poster, picture, metal print, paint by VAGANTE | Displate](https://images.openai.com/static-rsc-4/M5vHu-KriyWJ9FX5P_8szvDYlWMZuSc1A4aXyGjAVUlcDTNwm6AY-QamRYu4lX_umHTFjpU2NyzxQ0lDngkaASV3F4tYxcEWnEjf6XmWK8SyHwq5N1KhXqz92SKZFpb5Yg6mr-7wVoZZ_r4a0poTJEIEtUxBHCjL1DMUPkn3eF0?purpose=inline)
+
+**3. Soul Cultivation**
+
+Focus: Spiritual and mental development.
+
+- Soul strength.
+- Spiritual perception.
+- Mental techniques.
+- Soul attacks and resistance.
+
+Ideal for specialized spiritual combat.
+
+[御剑飞仙--player-LiblibAI](https://images.openai.com/static-rsc-4/QiXElus2KWMsdcgr4C6Ej7BphszuitL9BPBgqN8yQkulukUN1HJjdEI4RLHvZ7WCtX3D4LuW-as_2Y1GYSLKwksTe5FsYXxXSIfztqARBF0TUf6aY-wz5UPEhuJyQ56VcM-A6lvT2l28EVmYtltHeTOonosl9l462n_KLScpsOA?purpose=inline)
+
+**4. Martial Cultivation**
+
+Focus: Mastery of martial techniques.
+
+- Weapon mastery.
+- Stance development.
+- Technique proficiency.
+- Combat specialization.
+
+Ideal for sword, spear, fist and weapon cultivators.
+
+[AOEC - Học Tiếng Trung Online Hiệu Quả](https://images.openai.com/static-rsc-4/IO_A6ZurnR232rtOF3wWH7sb2z3EWStY-UbDnB7FguvS6jboE7uv8KUPsnCUcSDTJ3B6kL9Ta3xV-ZIpz5FqP1DHENvFP8p5b-Bi-XJzya2JG0HT7WDHiFkCWATvvksy_EW3BjPjD2LCyobo6DchIzziJzJLkbjUmv_ZObxSkVc?purpose=inline)
+
+**5. Dao Cultivation**
+
+Focus: Understanding and harmonizing with the Dao.
+
+- Dao comprehension.
+- Intent development.
+- Dao Fragments.
+- Higher-level Dao abilities.
+
+Ideal for players pursuing unusual and specialized builds.
+
+### **8.3 How specialization works**
+
+These should not be five mutually exclusive classes.
+
+Instead:
+
+- Every player develops the shared foundation.
+- Players choose a primary cultivation specialization.
+- Secondary specializations can be developed with additional investment.
+- Primary specialization determines stronger bonuses and access to advanced techniques.
+- Secondary specialization provides flexibility without matching primary-path mastery.
+
+For example:
+
+A player could become a Qi-focused sword cultivator, a body-focused martial cultivator or a soul-focused Dao cultivator.
+
+This creates many possible builds without requiring five entirely separate progression systems.
+
+### **8.4 When should specialization unlock?**
+
+My recommendation:
+
+- Mortal Tempering: Establish the common foundation.
+- Qi Gathering: Discover cultivation affinities.
+- Foundation Establishment: Unlock the primary specialization.
+- Golden Core: Develop deeper specialization and secondary techniques.
+- Nascent Soul onward: Unlock advanced hybrid combinations.
+
+These are proposed specialization milestones, while the Realm names and original unlocks remain from the existing codex.
+
+# **9. Lifespan and cultivation time**
+
+[Zhou Zhide: Keeper of Zhang Sanfeng’s Wudang Shrines  – Longhu Mountain Store](https://images.openai.com/static-rsc-4/tOnTHRT_nCiC6wGYoY1biZr5SXMnJLqPEiR3z69gHutKma3SPlGNPe9EfV1Z2LTbdZhBLQnuzqJOMkNaul8r1UvD9sWN_0pE02xrziM-Htw3ndSo4_LR147DxMH88Mve9B8GNdu3VcBL9B3EHFM92_gvushv3SGKmpLC_xNZBWI?purpose=inline)
+
+[longhumountain.com](https://longhumountain.com/blogs/the-great-encyclopedia-of-taoism/the-zhou-zhende?utm_source=chatgpt.com)
+
+Lifespan needs to be a meaningful progression constraint.
+
+The player begins with a finite lifespan, and reaching higher Realms increases their lifespan cap.
+
+Your existing Realm caps remain:
+
+| Realm                     | Lifespan cap |
+| ------------------------- | ------------ |
+| Mortal Tempering          | 80 years     |
+| Qi Gathering              | 120 years    |
+| Foundation                | 200 years    |
+| Golden Core               | 500 years    |
+| Nascent Soul              | 1,000 years  |
+| Deity Transformation      | 2,000 years  |
+| Void Refinement           | 4,000 years  |
+| Dao Unity                 | 8,000 years  |
+| Tribulation Transcendence | 16,000 years |
+
+### **Proposed lifespan rules**
+
+| Activity             | Lifespan impact                                  |
+| -------------------- | ------------------------------------------------ |
+| Normal cultivation   | Consumes time according to the world clock       |
+| Deep Seclusion       | Consumes time, with greater cultivation benefits |
+| Exploration          | Consumes time according to travel duration       |
+| Crafting             | No lifespan cost, retaining your existing rule   |
+| Training             | Consumes time                                    |
+| Breakthrough failure | Existing lifespan penalty                        |
+| Rest and recovery    | Consumes time                                    |
+
+One important implementation distinction:
+
+**Lifespan should be an actual in-game aging clock, not a separate fee charged every time a player clicks an activity.**
+
+For example, if a player spends eight in-game hours cultivating, eight hours should pass on their lifespan clock.
+
+The server should calculate this consistently, including offline time.
+
+Players should also have ways to extend lifespan through medicines, treasures, Realm advancement and special techniques.
+
+The exact world-time-to-real-time ratio needs to be established during balancing.
+
+# **10. Cultivation stages and Realm progression**
+
+The Nine Realms remain the backbone of DAO.
+
+However, each Realm should have its own cultivation identity and progression requirements.
+
+[How Wuxia Heroes Train: From Waterfall Meditation to Iron Palm | Wuxia World Guide](https://images.openai.com/static-rsc-4/5oU_XZtRdI6DrKmzSm-typP7y4RlYEBhG0FN4tUhXt0yh-NhOfLvGELzoRxTQQZW2bR46ZYHFc_w9e_lizviCcRmbmkgPZh4ma2mcX8YctxOlJulEHZPSQbUv8Y5IpzteBQTPGm5z_nBUO8LtnhPXDgtDH95ouuxM1W5MK4aX8A?purpose=inline)
+
+[修仙之路：天赋、努力与坚持](https://images.openai.com/static-rsc-4/WJsb7bc59QSg3-QR5DYziZ4pnkn07kxYs5ocb5ERnajb_3d4ybkDH_UUhyYMNOL39Lbu7wXewWLWVAqDRzWbrkCbwxX5IqcnTQgBbDowHBGltM4yV_X1twxlaY99P-D4SpCi8kk9igtjqys-wWfEds6Io9sp1CPHmJAphfZLIZg?purpose=inline)
+
+[丹道修炼-天之道-弘扬道家文化,传承国学经典](https://images.openai.com/static-rsc-4/7YV2LXaI5Yyw-3qh1L-s_9JTuHxBBaC-PMyTHMSIVPIFdK0Jv0Xqmn_D4hD-acd-k-fZLsw339zxU7prfTfNws8V6Lqk7_daXQCgLGx-D1OT2SDg3bhtaKRdPBByjC4cvvr94WUa2keHyg7XdKSPOhSSFsLIU8huzjvWXetpfX0?purpose=inline)
+
+8
+
+| Realm                     | Stages | Main cultivation objective                   |
+| ------------------------- | ------ | -------------------------------------------- |
+| Mortal Tempering          | 9      | Physical foundation and martial training     |
+| Qi Gathering              | 9      | Qi absorption and circulation                |
+| Foundation                | 4      | Dantian and foundation stabilization         |
+| Golden Core               | 4      | Condensation and perfection of Golden Core   |
+| Nascent Soul              | 4      | Soul formation and development               |
+| Deity Transformation      | 3      | Spiritual transformation and Personal Domain |
+| Void Refinement           | 3      | Understanding and refining spatial energies  |
+| Dao Unity                 | 3      | Harmonization with Dao Laws                  |
+| Tribulation Transcendence | 1      | Final heavenly tribulation and Ascension     |
+
+### **10.1 Stage advancement**
+
+Advancing between stages requires:
+
+- Sufficient Refined Qi.
+- Relevant foundation development.
+- Required Insight.
+- Acceptable stability.
+- Appropriate Realm-specific conditions.
+
+Minor breakthroughs should be relatively accessible when the player has prepared adequately.
+
+### **10.2 Major Realm advancement**
+
+Advancing into another Realm requires additional milestones.
+
+For example:
+
+**Foundation Establishment → Golden Core**
+
+Major breakthrough
+
+Example advancement checklist
+
+Meet the required Foundation stage
+
+Accumulate sufficient Refined Qi
+
+Develop Dantian stability
+
+Meet Golden Core comprehension requirements
+
+Maintain sufficient Dao Heart
+
+Reduce Pill Toxicity
+
+Prepare appropriate breakthrough resources
+
+**Advancement reward**
+
+- Golden Core formation.
+- New cultivation techniques.
+- Increased lifespan cap.
+- Higher Qi capacity.
+- New abilities and content.
+
+Major breakthroughs should be memorable progression milestones rather than simply larger versions of minor breakthroughs.
+
+# **11. Breakthrough system**
+
+Meaningful failure
+
+This system should preserve the existing transparent probability model.
+
+The player should always understand what affects their chances.
+
+### **11.1 Breakthrough probability**
+
+Your existing codex establishes:
+
+\\[ P = B + I + R + D + K + S - T \\]
+
+Where:
+
+| Variable | Meaning                       |
+| -------- | ----------------------------- |
+| B        | Base Realm Chance             |
+| I        | Insight Bonus                 |
+| R        | Spirit Root Bonus             |
+| D        | Dao Heart contribution        |
+| K        | Karma contribution            |
+| S        | Sect Spirit Vein contribution |
+| T        | Pill Toxicity penalty         |
+
+The final probability is:
+
+\\[ P\_{final}=\min(95,\max(5,P)) \\]
+
+I'd retain this formula as the core calculation.
+
+Additional cultivation characteristics can influence the underlying modifiers, but should not introduce hidden probability calculations.
+
+For example, foundation quality could contribute to the Root or Realm preparation modifier once its exact interaction is defined.
+
+### **11.2 Breakthrough preparation**
+
+Players can improve their odds through:
+
+- Refining Qi.
+- Improving Dao Heart.
+- Studying relevant manuals.
+- Reducing Pill Toxicity.
+- Activating formations.
+- Consuming appropriate pills.
+- Choosing suitable breakthrough locations.
+- Receiving sect Spirit Vein bonuses.
+
+### **11.3 Failure consequences**
+
+The existing failure penalty should remain:
+
+- Lose 30% of current Qi.
+- Lose 8–15 years of lifespan.
+- Lose 10 Dao Heart.
+
+I'd add temporary cultivation instability as a further consequence.
+
+**Proposed additional consequence: Cultivation Instability**
+
+A temporary condition following breakthrough failure.
+
+Possible effects:
+
+- Reduced cultivation efficiency.
+- Increased Qi deviation risk.
+- Temporary inability to attempt another major breakthrough.
+- Need for recovery or stabilization.
+
+This makes failure meaningful without permanently destroying the character.
+
+### **11.4 Recovery after failure**
+
+Players should have several recovery options:
+
+| Recovery method         | Benefit                                   |
+| ----------------------- | ----------------------------------------- |
+| Normal Meditation       | Gradually restore Dao Heart and stability |
+| Healing Pills           | Accelerate recovery                       |
+| Meridian Treatment      | Recover damaged meridians                 |
+| Sect Healing Facilities | Access specialized recovery               |
+| Deep Seclusion          | Restore cultivation stability             |
+| Specialized Techniques  | Improve recovery efficiency               |
+
+A player should never become permanently unable to progress because of one unlucky breakthrough.
+
+### **11.5 Perfect breakthroughs**
+
+I would also retain a distinction between ordinary success and exceptional success.
+
+A perfect breakthrough can award:
+
+- Improved foundation quality.
+- A temporary cultivation bonus.
+- A special breakthrough achievement.
+- A rare Dao-related opportunity.
+
+Perfect outcomes should reward preparation, not simply luck.
+
+# **12. Cultivation activities and time management**
+
+This is where the hybrid PBBG design becomes important.
+
+Players have passive and active progression opportunities.
+
+### **Passive activities**
+
+These can continue while the player is offline.
+
+| Activity              | Main output                                             |
+| --------------------- | ------------------------------------------------------- |
+| Qi Gathering          | Raw Qi                                                  |
+| Deep Seclusion        | Increased cultivation benefits and selected progression |
+| Herb Cultivation      | Medicinal resources                                     |
+| Formation Maintenance | Cave and cultivation bonuses                            |
+| Assigned Expeditions  | Resources and discoveries                               |
+
+### **Active activities**
+
+These generally require player decisions or direct participation.
+
+| Activity                 | Main output                       |
+| ------------------------ | --------------------------------- |
+| Qi Refinement            | Refined Qi                        |
+| Dao Study                | Insight                           |
+| Body Training            | Physical development              |
+| Martial Training         | Technique mastery                 |
+| Exploration              | Resources and discoveries         |
+| Fate Events              | Dao Intent and Karma              |
+| Breakthrough Preparation | Advancement readiness             |
+| PvP and Sparring         | Combat development and reputation |
+
+Some activities can be made partially automated later, but the initial design should distinguish their purposes.
+
+### **Activity scheduling**
+
+I recommend a single primary cultivation activity at a time.
+
+Players can also maintain independent background assignments, such as herb cultivation or a dispatched expedition, provided those systems have their own limits.
+
+This prevents players from simultaneously gaining the full benefits of every activity.
+
+# **13. Deep Seclusion system**
+
+[Zuowang: Taoistische Praxis des Vergessens, um mit dem Tao zu verschmelzen  – Longhu Mountain Store](https://images.openai.com/static-rsc-4/gsfETRPmvGeZWvutrnrPBIf22vbK_RNgTF4zJd9zpgrH9kUL14eAW91I6Zt3p-JODwsnrgR5ON8OGELf4iBO_iVLSNBBiJhg3LObSAZnkrabW5sJxzS741ZR3zg5DDhU9JkgNbtm5UCnXhW_c_SPz9D6_Ix8iIyH9tE_npnNldw?purpose=inline)
+
+[longhumountain.com](https://longhumountain.com/de/blogs/introduction-to-taoism-q-a/what-is-meant-by-sitting-in-forgetting-%E5%9D%90%E5%BF%98?utm_source=chatgpt.com)
+
+Deep Seclusion deserves its own mechanic.
+
+It represents withdrawing from the world to concentrate entirely on cultivation.
+
+Unlike ordinary Qi Gathering, Deep Seclusion should be a deliberate long-term commitment.
+
+### **Deep Seclusion options**
+
+| Focus                    | Benefit                          |
+| ------------------------ | -------------------------------- |
+| Qi Refinement            | Improve Qi refinement and purity |
+| Dao Comprehension        | Improve Insight progression      |
+| Foundation Stabilization | Strengthen foundation stability  |
+| Heart Cultivation        | Improve Dao Heart                |
+| Body Tempering           | Improve physical development     |
+
+### **Deep Seclusion bonuses**
+
+Your existing Dao of Stillness concept fits particularly well here.
+
+For example:
+
+- Normal uninterrupted Stillness bonus: +10% Qi.
+- Dao of Stillness bonus: +20% Qi.
+
+These values come from your existing codex.
+
+### **Risks**
+
+Deep Seclusion should introduce:
+
+- Lifespan consumption.
+- Reduced access to external activities.
+- Potential Qi deviation if stability is poor.
+- Opportunity costs from missing world events.
+
+Players should be able to set a duration and choose their focus before entering.
+
+They should also have defined interruption and emergency-exit rules.
+
+This creates an interesting decision between remaining isolated for stronger progression and participating in the living world.
+
+# **14. Cultivation and the living world**
+
+Cultivation should connect directly with DAO's other pillars.
+
+| Other system   | How it contributes to cultivation          |
+| -------------- | ------------------------------------------ |
+| Exploration    | Insight, spirit resources and inheritances |
+| Martial Arts   | Combat mastery and technique development   |
+| Alchemy        | Qi refinement, recovery and breakthroughs  |
+| Forging        | Equipment and combat improvements          |
+| Formations     | Better cultivation conditions              |
+| Sects          | Spirit Veins, teachings and resources      |
+| Fate Events    | Dao Intent and Karma                       |
+| Solar Terms    | Temporary cultivation modifiers            |
+| Secret Realms  | Rare cultivation methods and opportunities |
+| Player Economy | Access to materials and equipment          |
+
+This creates a player-driven ecosystem.
+
+A cultivator who doesn't enjoy exploration can specialize in crafting and trade.
+
+A combat-oriented cultivator can acquire rare materials through hunting and PvP.
+
+A sect-focused player can develop their cultivation through Spirit Veins and sect facilities.
+
+No single activity should become the only optimal route to progression.
+
+# **15. Solar Terms and environmental cultivation**
+
+Your existing 24 Solar Terms system should influence cultivation throughout the world.
+
+Each Solar Term introduces temporary modifiers.
+
+For example:
+
+| Solar Term           | Proposed cultivation benefit          |
+| -------------------- | ------------------------------------- |
+| Beginning of Spring  | General Wood Qi recovery              |
+| Awakening of Insects | +20% Wood Qi and Herb Garden growth   |
+| Grain Rain           | Water Qi and Alchemy benefits         |
+| Summer Solstice      | Fire Qi opportunities                 |
+| Autumn Equinox       | Metal Qi and refinement opportunities |
+| Winter Solstice      | Water Qi and meditation benefits      |
+
+Awakening of Insects and its +20% Wood Qi and Herb Garden benefits are already established in your codex.
+
+The other examples are proposed thematic modifiers that still need balancing.
+
+The important thing is that players have reasons to adjust their cultivation methods according to the world calendar.
+
+# **16. The actual player experience**
+
+Let's put all these systems together into an example.
+
+## **Example: A Cultivator's Progression**
+
+Illustrative player journey
+
+**Morning — Return to the game**
+
+The player returns after eight hours offline.
+
+- Collect accumulated Qi.
+- Review cultivation efficiency.
+- Refine accumulated energy.
+- Check foundation progress.
+
+**Midday — Active progression**
+
+The player notices their Insight is insufficient.
+
+- Explore Azure Cloud Range.
+- Encounter a rogue cultivator.
+- Win a martial encounter.
+- Discover an ancient scripture.
+- Gain Insight.
+
+**Afternoon — Preparation**
+
+The player returns to their cave.
+
+- Refine more Qi.
+- Stabilize their Dantian.
+- Prepare a breakthrough pill.
+- Activate their cultivation formation.
+
+**Evening — Advancement**
+
+The player meets all requirements.
+
+- Review breakthrough odds.
+- Choose the breakthrough location.
+- Attempt advancement.
+- Successfully advance to the next stage.
+
+**Before logging out**
+
+The player selects a new cultivation method and starts another offline cultivation session.
+
+This is the experience I want DAO to deliver.
+
+The player has meaningful activities when online, but their character continues developing when offline.
+
+# **17. The complete progression hierarchy**
+
+Here is how I'd organize the actual data and systems.
+
+**Character**
+
+Realm · Stage · Lifespan · Attributes · Spirit Root · Aptitude
+
+**Cultivation Foundation**
+
+Qi / Dantian
+
+Meridians
+
+Body
+
+Soul
+
+Dao Heart
+
+Dao Intent
+
+**Cultivation Progression**
+
+Qi Gathering · Refinement · Comprehension · Training · Foundation Development
+
+**Specialization**
+
+Qi · Body · Soul · Martial · Dao
+
+**Advancement**
+
+Requirements · Preparation · Breakthrough · Outcome · Recovery
+
+**Higher Realm and New Possibilities**
+
+This hierarchy should guide the game's database and interface organization.
+
+# **18. Cultivation interface**
+
+The cultivation screen should be the player's main character-development hub.
+
+I'd organize it into six sections rather than putting every mechanic on one page.
+
+## **Cultivation Chamber**
+
+**Foundation Establishment**
+
+Middle Stage · Stage 3
+
+Stable
+
+**Cultivation Progress**
+
+Illustrative
+
+# **68.5%**
+
+Refined Qi
+
+**68,500**
+
+Dao Heart
+
+**85 / 100**
+
+Qi Purity
+
+**85%**
+
+Pill Toxicity
+
+**8 / 100**
+
+**Cultivation Sections**
+
+Qi Cultivation
+
+Qi Refinement
+
+Foundation
+
+Dao Comprehension
+
+Heart & Soul
+
+Breakthrough
+
+**Current Cultivation**
+
+**Azure Cloud Scripture**
+
+Azure Spirit Mountain · Qi Gathering
+
+Active
+
+This is a proposed interface layout, not a live game screen.
+
+The screen should provide:
+
+1. An overview of the character's cultivation.
+2. A dedicated Qi cultivation and refinement interface.
+3. Foundation and attribute development.
+4. Dao comprehension and specialization.
+5. Current activities and offline progress.
+6. Breakthrough requirements and history.
+
+The player should be able to understand their current bottleneck without navigating through several unrelated screens.
+
+# **19. Numerical balancing and implementation rules**
+
+Before development, these are the rules I would establish for the underlying game logic.
+
+| System           | Design rule                                        |
+| ---------------- | -------------------------------------------------- |
+| Qi generation    | Based on method, location and compatibility        |
+| Qi refinement    | Converts Raw Qi into Refined Qi                    |
+| Qi purity        | A quality rating, not a spendable currency         |
+| Insight          | Earned through knowledge and activities            |
+| Foundation       | Persistent character development                   |
+| Dao Heart        | 0–100 stability resource                           |
+| Pill Toxicity    | 0–100 accumulated condition                        |
+| Lifespan         | Server-managed aging clock                         |
+| Offline progress | Server-calculated with accumulation limits         |
+| Specialization   | Common foundation followed by focused development  |
+| Breakthrough     | Transparent probability calculation                |
+| Failure          | Meaningful penalties with recoverable consequences |
+
+### **Important technical safeguards**
+
+- All progression calculations must be server-authoritative.
+- Offline cultivation must not be calculated using client-submitted timestamps.
+- Players must not be able to duplicate cultivation rewards by refreshing or reconnecting.
+- Breakthrough attempts must be atomic transactions.
+- Every breakthrough should have a recorded result.
+- Random outcomes should be generated and validated server-side.
+- Recovery should never permanently lock a player out of progression.
+- The economy must have resource sinks to prevent unlimited inflation.
+
+# **20. What is finalized and what still needs numerical tuning?**
+
+I want to distinguish between the actual design decisions and the numbers that still require balancing.
+
+## **Design decisions established**
+
+Design direction locked
+
+- Hybrid passive and active progression.
+- Shared cultivation foundation.
+- Specialized cultivation paths.
+- Raw Qi and Refined Qi distinction.
+- Qi quality and quantity distinction.
+- Foundation, Dao and Heart development.
+- Nine Realm progression.
+- Meaningful but recoverable breakthrough failure.
+- Offline cultivation.
+- Integration with exploration, crafting, sects and martial arts.
+  ## **Still requiring numerical specification**
+  Balancing and engineering
+- Base Qi generation per Realm.
+- Refinement conversion rates.
+- Cultivation method multipliers.
+- Offline accumulation limits.
+- Exact Realm and stage requirements.
+- Insight acquisition rates.
+- Foundation development costs.
+- Specialization unlock costs and bonuses.
+- Lifespan-to-real-time conversion.
+- Breakthrough formula coefficients.
+- Cultivation instability duration and recovery.
+- Perfect breakthrough conditions.
+
+These are not missing design concepts. They are the detailed numerical specifications needed to implement the system properly.
+
+# **21. Recommended development order**
+
+I would not develop all these mechanics simultaneously.
+
+Build them in this order:
+
+| Phase | Development scope                                      |
+| ----- | ------------------------------------------------------ |
+| 1     | Character attributes, Spirit Roots and Realm structure |
+| 2     | Qi Gathering and offline progression                   |
+| 3     | Qi Refinement, Dantian and meridians                   |
+| 4     | Insight, Dao Heart and Dao Intent                      |
+| 5     | Breakthrough preparation and resolution                |
+| 6     | Foundation quality and recovery                        |
+| 7     | Cultivation specialization                             |
+| 8     | Deep Seclusion and advanced cultivation                |
+| 9     | Body, Soul and higher Dao systems                      |
+| 10    | Integration with the rest of the world                 |
+
+For the first playable version, I would focus on Mortal Tempering through Foundation Establishment. This gives us enough progression to test the fundamental loop without implementing all nine Realms immediately.
+
+# **Final design direction**
+
+I would officially establish the following as DAO's cultivation philosophy:
+
+**Every cultivator begins with the same fundamental path, but no two cultivators need to develop the same way.**
+
+The common foundation ensures the game has consistent progression rules.
+
+Specialization gives players identity.
+
+Passive cultivation makes DAO suitable for a persistent browser-based game.
+
+Active decisions make the experience engaging.
+
+Meaningful breakthroughs make advancement rewarding.
+
+And the interconnected world ensures cultivation is never isolated from the rest of the game.
+
+**One particularly important decision:** Don't make Qi accumulation the primary measure of a player's strength. Their Realm, foundation quality, Qi refinement, Dao comprehension, techniques, specialization and preparation should all contribute to their actual capabilities.
+
+That is the direction I'd use as the official DAO cultivation system specification.

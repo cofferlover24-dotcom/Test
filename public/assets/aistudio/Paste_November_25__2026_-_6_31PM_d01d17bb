@@ -1,0 +1,1721 @@
+DAO
+
+Game Design Document (GDD)
+
+Version: 0.1
+Genre: Persistent Browser-Based Game (PBBG), Cultivation RPG, Martial Arts, Strategy
+Setting: Chinese-inspired Wuxia / Xianxia fantasy
+Platform: Web browser, desktop-first with responsive mobile support
+Game Structure: Persistent multiplayer, asynchronous progression, real-time timers, player-driven economy
+
+1. Game Overview
+
+1.1 High Concept
+
+Dao is a persistent multiplayer cultivation game inspired by Chinese martial arts, Wuxia, and Xianxia mythology.
+
+Players begin as ordinary cultivators with limited knowledge, weak cultivation foundations, and access to only basic cultivation methods.
+
+Through meditation, gathering spiritual energy, refining Qi, studying techniques, exploring the wilderness, defeating beasts, joining sects, and challenging other cultivators, players gradually develop their bodies, meridians, Dantian, and spiritual foundations.
+
+The ultimate objective is to walk the Path of Dao.
+
+There is no single predetermined path to becoming powerful. Players develop through different cultivation methods, martial disciplines, techniques, resources, and social affiliations.
+
+1.2 Design Philosophy
+
+Dao should revolve around five principles:
+
+Cultivation is the foundation. Every major progression system should connect to the character's cultivation development.
+
+Preparation matters. Techniques, equipment, resources, cultivation methods, and character development should influence combat.
+
+Time is a gameplay resource. Players manage activities, cultivation cycles, and long-term progression.
+
+The world exists beyond the player. Other players, sects, merchants, beasts, and territories continue to exist whether a particular player is online or not.
+
+Progression requires understanding. Players should improve their cultivation through better methods and knowledge, not simply by waiting for larger numbers.
+
+1.3 Target Experience
+
+Players should feel like they are developing an actual cultivator.
+
+Examples:
+
+Spending time gathering spiritual energy in a suitable environment.
+
+Improving Qi refinement efficiency through cultivation methods.
+
+Opening and strengthening meridian gates.
+
+Discovering a new cultivation technique.
+
+Preparing for a breakthrough.
+
+Traveling into dangerous wilderness territories.
+
+Finding rare materials and spiritual herbs.
+
+Joining a sect and contributing to its development.
+
+Building a specialized martial arts discipline.
+
+Competing against other cultivators through duels and rankings.
+
+The game should reward both regular engagement and long-term planning.
+
+2. Core Gameplay Structure
+
+2.1 Four Main Gameplay Pillars
+
+The game is divided into four primary sections.
+
+A. Meditate
+
+<description>Personal character development and cultivation management.</description>
+
+This is the central progression system and the foundation of the entire game.
+
+Primary features:
+
+Dantian management
+
+Qi gathering
+
+Qi refinement
+
+Core Qi development
+
+Cultivation breakthroughs
+
+Meridian development
+
+Cultivation techniques
+
+Equipment management
+
+Character attributes
+
+Inventory and resources
+
+The Meditate section should be the primary location for managing the player's character.
+
+B. Sect
+
+<description>Organization, progression, knowledge, and social development.</description>
+
+Players can join sects or other cultivation organizations.
+
+Primary features:
+
+Sect membership
+
+Sect ranks
+
+Sect contribution
+
+Sect missions
+
+Technique libraries
+
+Sect shops
+
+Training facilities
+
+Sect reputation
+
+Sect competitions
+
+Sect alliances and rivalries
+
+Sects provide access to knowledge, resources, training opportunities, and exclusive techniques.
+
+C. Wilds
+
+<description>Exploration, gathering, hunting, and resource acquisition.</description>
+
+The Wilds represent the dangerous regions outside established settlements.
+
+Primary features:
+
+Hex-based world exploration
+
+Resource gathering
+
+Spiritual herb collection
+
+Mining
+
+Beast hunting
+
+Rare encounters
+
+Hidden locations
+
+Exploration discoveries
+
+Wilderness events
+
+Resource nodes
+
+The Wilds should provide an important alternative to passive cultivation.
+
+Players need to venture into the world to obtain materials and resources that cannot simply be generated through meditation.
+
+D. Duels
+
+<description>Martial arts combat and player competition.</description>
+
+This section focuses on combat between cultivators.
+
+Primary features:
+
+Player-versus-player duels
+
+Combat challenges
+
+Martial techniques
+
+Weapon disciplines
+
+Combat rankings
+
+Combat records
+
+Sparring
+
+Tournament events
+
+Duels should emphasize preparation, cultivation development, technique selection, and character specialization.
+
+Combat should not be determined exclusively by cultivation realm.
+
+3. Core Progression System
+
+3.1 The Cultivation Cycle
+
+The fundamental progression system follows this structure:
+
+Gather → Raw Qi → Refine → Core Qi → Foundation → Breakthrough
+
+This is the central mechanical loop of Dao.
+
+Stage 1: Gather
+
+The player gathers spiritual energy from the surrounding environment.
+
+Gathering produces Raw Qi.
+
+Raw Qi is temporary, unrefined spiritual energy and should not directly represent permanent cultivation progression.
+
+Gathering efficiency depends on:
+
+Environment
+
+Spiritual energy density
+
+Gathering technique
+
+Character cultivation attributes
+
+Environmental bonuses
+
+Special cultivation equipment
+
+Different locations should have different spiritual energy characteristics.
+
+Stage 2: Raw Qi
+
+Raw Qi is stored temporarily before refinement.
+
+It represents the amount of spiritual energy the cultivator has gathered but has not yet successfully incorporated into their Dantian.
+
+Raw Qi should have a soft pressure threshold.
+
+Excessive Raw Qi should reduce the efficiency of gathering and refinement rather than creating unlimited progression.
+
+The player should be encouraged to refine accumulated energy instead of allowing Raw Qi to grow indefinitely.
+
+Stage 3: Refine
+
+The player converts Raw Qi into Core Qi.
+
+Refinement efficiency is influenced by three major factors:
+
+Qi purity
+
+Meridian conductivity
+
+Refinement technique efficiency
+
+Conceptually:
+
+Core Qi Gain = Raw Qi × Purity × Conductivity × Refinement Efficiency
+
+The formula should be normalized internally to produce valid conversion rates.
+
+Refinement losses are distributed across:
+
+Core Qi successfully absorbed
+
+Spiritual energy dissipated
+
+Energy converted into heat
+
+Small amounts of dross or impurities
+
+Not all gathered energy should become permanent cultivation progress.
+
+Stage 4: Core Qi
+
+Core Qi represents permanent cultivated spiritual energy stored within the Dantian.
+
+It is the primary numerical measure of cultivation progress.
+
+Core Qi is used to:
+
+Progress through cultivation stages
+
+Meet breakthrough requirements
+
+Improve cultivation-related capabilities
+
+Unlock advanced techniques and systems
+
+Unlike Raw Qi, Core Qi should not disappear through ordinary gathering or refinement cycles.
+
+Stage 5: Foundation
+
+The Foundation represents the structural quality and capacity of the cultivator's Dantian and cultivation base.
+
+It is the sole hard progression limit for cultivation advancement.
+
+Raw Qi pressure is a soft operational limitation.
+
+Core Foundation is the actual progression gate.
+
+This distinction prevents the game from becoming a simple accumulation system where a player can advance indefinitely by gathering enough energy.
+
+Foundation development should require appropriate cultivation progress, techniques, materials, and breakthroughs.
+
+Stage 6: Breakthrough
+
+When the player satisfies the required conditions, they can attempt to advance to the next cultivation stage.
+
+A breakthrough may require:
+
+Minimum Core Qi
+
+Foundation requirements
+
+Meridian conditions
+
+Appropriate cultivation method
+
+Specific resources
+
+Required insights or knowledge
+
+Breakthroughs should represent meaningful milestones rather than automatic level-ups.
+
+Failure should be designed carefully. It can result in lost materials, temporary instability, or delayed advancement, but should not arbitrarily erase extensive player progress.
+
+4. Dantian System
+
+The Dantian is the central interface and mechanical core of cultivation.
+
+It manages:
+
+Raw Qi storage
+
+Core Qi storage
+
+Refinement
+
+Cultivation foundation
+
+Qi pressure
+
+Cultivation activity
+
+The Dantian should be the main interactive area of the Meditate section.
+
+4.1 Player Interaction
+
+The Dantian is an interactive cultivation interface.
+
+The player clicks the Dantian to perform the active cultivation action.
+
+Gather and Refine controls should only switch the current activity mode.
+
+They should not independently perform cultivation.
+
+For example:
+
+Select Gather.
+
+Click the Dantian to gather Raw Qi.
+
+Select Refine.
+
+Click the Dantian to refine accumulated Raw Qi.
+
+Review Core Qi gained and refinement losses.
+
+This creates a consistent relationship between the player's character and the cultivation interface.
+
+4.2 Automation Progression
+
+Cultivation automation should be earned through progression.
+
+Phase 1: Manual Cultivation
+
+Player selects Gather or Refine.
+
+Player actively clicks the Dantian.
+
+Activities are manually controlled.
+
+Phase 2: Passive / Automatic Cultivation
+
+Players unlock automatic gathering and refinement.
+
+Cultivation can continue without repeated input.
+
+Players manage efficiency, pressure, and activity settings.
+
+Phase 3: Dual Circulation
+
+An advanced cultivation capability unlocked through progression.
+
+Allows a more sophisticated cultivation cycle.
+
+Provides improved management of gathering and refinement.
+
+Must remain locked until the player earns it.
+
+Dual Circulation must not be available to new characters.
+
+5. Meridian System
+
+Meridians control the movement of spiritual energy throughout the cultivator's body.
+
+The system consists of twelve primary meridians.
+
+Each meridian has its own development and progression.
+
+5.1 Meridian Attributes
+
+Each meridian should have:
+
+Conductivity
+
+Integrity
+
+Development level
+
+Gate progression
+
+Energy capacity or flow characteristics
+
+Conductivity
+
+Determines how efficiently spiritual energy moves through the meridian network.
+
+Conductivity directly influences Qi refinement efficiency.
+
+Integrity
+
+Represents the physical and spiritual stability of the meridian.
+
+It affects the cultivator's ability to safely handle spiritual energy.
+
+Meridian Gates
+
+Meridian gates are progression checkpoints.
+
+Opening gates improves the flow of Qi and can unlock additional capabilities.
+
+Some cultivation techniques may require particular meridian gates to be opened.
+
+5.2 Meridian Progression
+
+Meridian development should be separate from ordinary Core Qi accumulation.
+
+Players should need specific techniques, training, resources, or cultivation milestones to develop their meridians.
+
+This creates an additional layer of character progression beyond simply increasing Core Qi.
+
+6. Cultivation Techniques
+
+Cultivation techniques determine how a player gathers, processes, controls, and utilizes spiritual energy.
+
+Techniques should be divided into three separate progression books.
+
+6.1 Gathering Techniques
+
+Improve the ability to absorb Raw Qi from the environment.
+
+Examples of possible attributes:
+
+Gathering speed
+
+Environmental absorption
+
+Spiritual energy detection
+
+Gathering efficiency
+
+6.2 Refinement Techniques
+
+Improve the conversion of Raw Qi into Core Qi.
+
+Examples:
+
+Refinement efficiency
+
+Qi purity
+
+Dross reduction
+
+Energy stability
+
+6.3 Meridian Techniques
+
+Improve the character's ability to circulate spiritual energy through their meridians.
+
+Examples:
+
+Meridian conductivity
+
+Meridian integrity
+
+Gate development
+
+Qi circulation efficiency
+
+6.4 Technique Acquisition
+
+Techniques can be obtained through:
+
+Sect libraries
+
+Sect rewards
+
+Wilderness discoveries
+
+Hidden locations
+
+NPC interactions
+
+Breakthrough rewards
+
+Special encounters
+
+Trading between players, where permitted
+
+Techniques should have different grades, requirements, and specializations.
+
+Higher-grade techniques should not simply be direct percentage upgrades. They should introduce different strategic advantages and trade-offs.
+
+7. Cultivation Realms
+
+Cultivation realms represent major character progression milestones.
+
+The game should use a recognizable Wuxia/Xianxia-inspired hierarchy.
+
+An initial progression structure:
+
+Realm
+
+Main Development
+
+Qi Gathering
+
+Gathering and refining spiritual energy
+
+Foundation Establishment
+
+Stabilizing the cultivation foundation
+
+Core Formation
+
+Developing a powerful spiritual core
+
+Nascent Soul
+
+Developing spiritual consciousness
+
+Soul Transformation
+
+Advancing spiritual control
+
+Void Refinement
+
+Manipulating higher spiritual energies
+
+Body Integration
+
+Harmonizing body and cultivation
+
+Mahayana
+
+Approaching the limits of mortal cultivation
+
+Tribulation Transcendence
+
+Overcoming the final mortal limitations
+
+Each realm should have multiple sub-stages, such as:
+
+Early
+
+Middle
+
+Late
+
+Peak
+
+The names and exact number of sub-stages can be adjusted during progression balancing.
+
+Each major realm should unlock new capabilities, locations, resources, techniques, and challenges.
+
+Cultivation should not be limited to realm progression. Meridian development, techniques, equipment, martial mastery, and knowledge should remain meaningful.
+
+8. Wilds and Exploration
+
+8.1 World Structure
+
+The Wilds should use a hex-based exploration system.
+
+Each hex represents a particular region or location.
+
+Hexes can contain:
+
+Forests
+
+Mountains
+
+Rivers
+
+Spirit-rich areas
+
+Ancient ruins
+
+Caves
+
+Beast territories
+
+Resource deposits
+
+Hidden locations
+
+Dangerous regions
+
+Different hexes should have distinct environmental characteristics.
+
+8.2 Exploration
+
+Players discover new hexes by traveling through accessible neighboring locations.
+
+Exploration should consume time and may require resources.
+
+The system should support:
+
+Travel duration
+
+Exploration progress
+
+Environmental danger
+
+Discovery rewards
+
+Encounters
+
+Location-specific resources
+
+Players should gradually reveal the world rather than having complete access to every location immediately.
+
+8.3 Gathering
+
+Gathering activities include:
+
+Herbalism
+
+Mining
+
+Woodcutting
+
+Spirit resource collection
+
+Rare material harvesting
+
+Resources should have different environmental requirements and levels of rarity.
+
+8.4 Beasts
+
+Magical beasts inhabit the wilderness.
+
+They serve as:
+
+Combat encounters
+
+Resource sources
+
+Exploration threats
+
+Rare discoveries
+
+Hunting targets
+
+Beasts should have distinct attributes, behavior, strength, and potential drops.
+
+Higher-level areas should contain more dangerous creatures and more valuable resources.
+
+9. Combat and Martial Arts
+
+9.1 Combat Philosophy
+
+Combat should be based on character development, preparation, and martial specialization.
+
+Cultivation provides the foundation of a character's power.
+
+Martial arts techniques determine how that power is applied.
+
+Players should not automatically win simply because they have a higher cultivation realm.
+
+9.2 Character Combat Attributes
+
+Suggested attributes:
+
+Attribute
+
+Purpose
+
+Strength
+
+Physical damage
+
+Constitution
+
+Health and physical resilience
+
+Agility
+
+Speed and evasion
+
+Vitality
+
+Endurance and recovery
+
+Spiritual Power
+
+Spiritual attack capability
+
+Perception
+
+Accuracy and combat awareness
+
+Control
+
+Precision and technique execution
+
+These attributes should connect to cultivation, martial training, equipment, and techniques.
+
+9.3 Martial Disciplines
+
+Players can specialize in different combat disciplines.
+
+Examples:
+
+Swordsmanship
+
+Saber Arts
+
+Spear Arts
+
+Fist Techniques
+
+Palm Techniques
+
+Leg Techniques
+
+Movement Arts
+
+Internal Arts
+
+Defensive Arts
+
+Each discipline should have its own techniques, mastery, requirements, and combat identity.
+
+9.4 Techniques in Combat
+
+Combat techniques should have different purposes:
+
+Offensive attacks
+
+Defensive techniques
+
+Counterattacks
+
+Movement techniques
+
+Internal energy attacks
+
+Control and disruption
+
+Recovery techniques
+
+Players should build a combat loadout rather than having access to every learned technique simultaneously.
+
+9.5 Duels
+
+The Duels section should support:
+
+Asynchronous challenges
+
+Direct player challenges
+
+Practice matches
+
+Ranked duels
+
+Tournament competitions
+
+A duel should produce a combat report that explains:
+
+Techniques used
+
+Damage dealt
+
+Defensive actions
+
+Significant combat events
+
+Final outcome
+
+This is particularly important for a PBBG where players may not be online simultaneously.
+
+10. Sects and Organizations
+
+Sects provide the primary social and organizational structure of the game.
+
+10.1 Sect Membership
+
+Players can join existing sects or eventually establish their own.
+
+Membership can provide:
+
+Access to sect techniques
+
+Training facilities
+
+Sect missions
+
+Sect resources
+
+Group activities
+
+Social interaction
+
+Sect progression
+
+10.2 Sect Ranks
+
+Example structure:
+
+Outer Disciple
+
+Inner Disciple
+
+Core Disciple
+
+Elder
+
+Grand Elder
+
+Sect Master
+
+Ranks determine permissions, responsibilities, and access to certain sect benefits.
+
+10.3 Sect Contribution
+
+Players earn contribution through:
+
+Missions
+
+Resource donations
+
+Training activities
+
+Sect events
+
+Combat achievements
+
+Organization activities
+
+Contribution can be exchanged for sect-specific benefits.
+
+10.4 Sect Development
+
+Sects should have their own progression.
+
+Possible development areas:
+
+Technique library
+
+Training grounds
+
+Alchemy facilities
+
+Resource storage
+
+Defensive formations
+
+Sect reputation
+
+Territorial influence
+
+Sect development should require meaningful participation from members.
+
+11. Items, Equipment, and Crafting
+
+11.1 Item Categories
+
+Items should be organized into clear categories.
+
+Category
+
+Examples
+
+Cultivation
+
+Qi resources, foundation materials
+
+Consumables
+
+Pills, potions, recovery items
+
+Materials
+
+Herbs, ores, wood, beast materials
+
+Weapons
+
+Swords, sabers, spears
+
+Armor
+
+Robes, protective equipment
+
+Accessories
+
+Rings, pendants, bracelets
+
+Techniques
+
+Cultivation and martial arts manuals
+
+Quest Items
+
+Documents, tokens, special objects
+
+Treasures
+
+Rare artifacts and spiritual objects
+
+11.2 Equipment
+
+Equipment should provide meaningful character bonuses.
+
+Examples:
+
+Weapons improve combat capabilities.
+
+Armor improves defense and survivability.
+
+Accessories provide specialized attributes.
+
+Cultivation artifacts improve gathering, refinement, or energy management.
+
+Equipment should support different builds instead of creating a single universally superior setup.
+
+11.3 Crafting
+
+Crafting should use materials acquired through exploration, gathering, hunting, and trading.
+
+Initial crafting professions:
+
+Blacksmithing
+
+Alchemy
+
+Refining
+
+Formation Crafting
+
+Each profession should have its own recipes, materials, progression, and specialization.
+
+11.4 Alchemy
+
+Alchemy produces pills and consumables that support cultivation.
+
+Possible categories:
+
+Healing pills
+
+Recovery pills
+
+Qi enhancement pills
+
+Meridian development pills
+
+Breakthrough assistance pills
+
+Resistance and protection pills
+
+Alchemy should supplement cultivation rather than replace its core requirements.
+
+12. NPCs, Quests, and World Content
+
+NPCs should provide structure and context to the persistent world.
+
+Types of NPCs:
+
+Sect Masters
+
+Elders
+
+Disciples
+
+Merchants
+
+Alchemists
+
+Blacksmiths
+
+Traveling cultivators
+
+Wilderness explorers
+
+Beast hunters
+
+Quest givers
+
+12.1 Quest Categories
+
+Main progression quests
+
+Sect missions
+
+Gathering requests
+
+Hunting contracts
+
+Exploration discoveries
+
+Crafting commissions
+
+Daily activities
+
+Weekly challenges
+
+Hidden quests
+
+Quests should reward resources, knowledge, reputation, techniques, and progression opportunities.
+
+Not every reward should be a currency payout.
+
+Some quests should unlock new systems or reveal hidden areas.
+
+13. Economy and Trading
+
+Dao should have a player-driven economy supported by NPC merchants and resource systems.
+
+13.1 Currencies
+
+Initial currency structure:
+
+Spirit Stones: primary economic currency.
+
+Sect Contribution: organization-specific currency.
+
+Reputation: progression and access measurement.
+
+Additional specialized currencies should only be introduced when they serve a distinct gameplay purpose.
+
+13.2 Player Trading
+
+Players should eventually be able to:
+
+Sell materials
+
+Purchase resources
+
+Trade equipment
+
+Exchange crafted items
+
+Sell permitted techniques
+
+Participate in market activities
+
+13.3 Economy Principles
+
+The economy should have both resource sources and resource sinks.
+
+Sources:
+
+Gathering
+
+Hunting
+
+Quests
+
+Exploration
+
+Crafting
+
+NPC rewards
+
+Sinks:
+
+Crafting costs
+
+Equipment maintenance
+
+Travel expenses
+
+Sect contributions
+
+Training fees
+
+Special progression materials
+
+Rare items should retain value through meaningful scarcity and utility.
+
+14. Persistent World and Multiplayer
+
+Dao should operate as a shared persistent world.
+
+Players should not need to be online at the same time for meaningful interaction.
+
+14.1 Asynchronous Activities
+
+Examples:
+
+Cultivation
+
+Gathering
+
+Refinement
+
+Travel
+
+Crafting
+
+Resource production
+
+Training
+
+These activities should use server-side timers and activity calculations.
+
+14.2 Multiplayer Features
+
+Player profiles
+
+Friends
+
+Sect membership
+
+Private messages
+
+Public chat
+
+Player trading
+
+Duels
+
+Rankings
+
+Tournaments
+
+Sect competitions
+
+World events
+
+14.3 Player Identity
+
+Each player should develop an identifiable cultivation profile.
+
+This can include:
+
+Cultivation realm
+
+Sect
+
+Martial discipline
+
+Cultivation method
+
+Equipment
+
+Achievements
+
+Reputation
+
+Combat records
+
+The objective is to make characters feel distinct even when they share the same cultivation realm.
+
+15. Offline Progression and Activity Management
+
+Offline progression is essential to the PBBG format.
+
+However, offline progression should be efficient without becoming an unlimited accumulation exploit.
+
+15.1 Offline Cultivation
+
+Cultivation should continue when players are offline, provided they have unlocked the appropriate automatic cultivation capabilities.
+
+Offline efficiency should be lower than active cultivation.
+
+Initial balancing targets:
+
+Parameter
+
+Initial Target
+
+Early Raw Qi gathering
+
+100–200/min
+
+Active conversion rate
+
+50–60%
+
+Offline efficiency
+
+60–75%
+
+Processed Qi as dross
+
+5–10%
+
+Normal Raw Qi pressure target
+
+~60%
+
+Maximum intended pressure
+
+~80%
+
+These are initial balancing targets, not final production values.
+
+15.2 Offline Safety
+
+Offline cultivation must not cause unchecked Raw Qi accumulation.
+
+The system should automatically manage gathering and refinement.
+
+If pressure reaches a configured threshold, gathering should slow down or pause while refinement catches up.
+
+Offline cultivation must not cause automatic Qi Deviation.
+
+Dual Circulation and other advanced mechanics should be unlocked through actual progression, not simply granted by account age.
+
+16. Progression and Player Retention
+
+Dao should provide progression at multiple time scales.
+
+Time Scale
+
+Player Experience
+
+Minutes
+
+Manage cultivation, gather, refine, review resources
+
+Hours
+
+Complete activities, explore, craft, develop techniques
+
+Daily
+
+Complete sect activities, challenges, and progression goals
+
+Weekly
+
+Improve cultivation, develop characters, participate in events
+
+Long-term
+
+Advance realms, specialize in martial arts, develop sects
+
+The game should not rely exclusively on daily login rewards.
+
+Players should have meaningful long-term goals and the freedom to choose how they spend their time.
+
+16.1 Progression Layers
+
+Core Qi and cultivation realm.
+
+Dantian and foundation development.
+
+Meridian development.
+
+Gathering, refinement, and meridian techniques.
+
+Martial disciplines and combat mastery.
+
+Equipment and crafting.
+
+Sect rank and reputation.
+
+Exploration and world discoveries.
+
+These progression layers should complement one another.
+
+17. User Interface and User Experience Direction
+
+The interface should communicate cultivation, progression, and character development without making the game difficult to navigate.
+
+The UI should borrow the organizational and interaction concepts of effective management and progression-based browser games, while establishing its own Chinese cultivation identity.
+
+17.1 Primary Navigation
+
+The four main sections should remain:
+
+Sect
+
+Meditate
+
+Wilds
+
+Duels
+
+These should serve as the main navigation structure.
+
+Secondary features such as inventory, character information, market, quests, and social features should be accessible without competing with the primary sections.
+
+17.2 Meditate Interface
+
+The Meditate interface should prioritize the Dantian.
+
+Important information:
+
+Current cultivation realm
+
+Core Qi
+
+Raw Qi
+
+Qi pressure
+
+Refinement efficiency
+
+Foundation condition
+
+Meridian development
+
+Current cultivation activity
+
+The Dantian should be the visual focal point.
+
+Gather and Refine should operate as activity selectors, while interaction with the Dantian performs the selected action.
+
+17.3 Sect Interface
+
+The Sect interface should prioritize:
+
+Sect identity
+
+Player rank
+
+Sect reputation
+
+Contribution
+
+Available missions
+
+Technique library
+
+Sect facilities
+
+17.4 Wilds Interface
+
+The Wilds interface should prioritize:
+
+Hex map
+
+Current location
+
+Nearby locations
+
+Travel activities
+
+Resource nodes
+
+Encounters
+
+Environmental information
+
+17.5 Duels Interface
+
+The Duels interface should prioritize:
+
+Character combat profile
+
+Equipped techniques
+
+Martial disciplines
+
+Available challenges
+
+Rankings
+
+Combat history
+
+17.6 Visual Identity
+
+Suggested visual direction:
+
+Traditional Chinese-inspired aesthetics.
+
+Refined ink and parchment textures.
+
+Muted natural backgrounds.
+
+Deep jade, charcoal, dark red, bronze, and gold accents.
+
+Elegant Chinese-inspired decorative details.
+
+Subtle spiritual energy effects.
+
+Clear typography and readable information hierarchy.
+
+Avoid making the interface overly ornamental.
+
+Visual effects should reinforce the cultivation theme without reducing readability or usability.
+
+18. Technical and Gameplay Architecture
+
+18.1 Persistent Activity System
+
+Activities should be represented as server-managed processes.
+
+Examples:
+
+Cultivation activity
+
+Gathering activity
+
+Refinement activity
+
+Travel activity
+
+Crafting activity
+
+Training activity
+
+Each activity should have:
+
+Activity type
+
+Start timestamp
+
+Duration or completion condition
+
+Required resources
+
+Expected outcome
+
+Progression modifiers
+
+Completion state
+
+The server should calculate elapsed progress using timestamps instead of relying on a browser remaining open.
+
+18.2 Server Authority
+
+The server must remain the source of truth for:
+
+Character attributes
+
+Cultivation progression
+
+Inventory
+
+Currency
+
+Combat outcomes
+
+Activity completion
+
+Trading
+
+Resource generation
+
+Client-side calculations should never independently determine permanent rewards.
+
+18.3 Data-Driven Content
+
+Game content should be stored in structured data rather than hardcoded throughout gameplay logic.
+
+This includes:
+
+Items
+
+Techniques
+
+Cultivation realms
+
+Meridian definitions
+
+NPCs
+
+Quests
+
+Beasts
+
+Resources
+
+Recipes
+
+Equipment
+
+Locations
+
+Events
+
+This will allow the game to expand without requiring major changes to its underlying systems.
+
+19. MVP Scope
+
+The initial release should focus on establishing the main cultivation loop and the four gameplay pillars.
+
+Do not attempt to build the entire world before the core gameplay is functional.
+
+19.1 MVP Features
+
+System
+
+MVP Requirement
+
+Accounts
+
+Registration, login, character creation
+
+Meditate
+
+Dantian, Gather, Refine
+
+Qi
+
+Raw Qi, Core Qi, refinement efficiency
+
+Cultivation
+
+Initial realms and breakthrough
+
+Foundation
+
+Basic foundation progression
+
+Meridians
+
+Twelve meridians with initial development
+
+Techniques
+
+Gathering, Refinement, Meridian books
+
+Automation
+
+Passive cultivation unlock
+
+Sect
+
+Join a sect, ranks, contribution
+
+Wilds
+
+Basic hex exploration and gathering
+
+Beasts
+
+Basic wilderness encounters
+
+Duels
+
+Basic asynchronous PvP
+
+Items
+
+Inventory and basic equipment
+
+Economy
+
+Basic currency and NPC merchants
+
+Persistence
+
+Server-side timers and offline progression
+
+19.2 MVP Exclusions
+
+The following should be postponed until the foundation is stable:
+
+Player-created sects
+
+Large-scale sect wars
+
+Complex territorial warfare
+
+Advanced alchemy
+
+Formation systems
+
+Extensive beast evolution
+
+High-level cultivation realms
+
+Large-scale world events
+
+Advanced player trading
+
+Dual Circulation
+
+These features should be designed for future expansion without delaying the initial playable version.
+
+20. Development Roadmap
+
+Phase 1: Core Foundation
+
+Account and character systems
+
+Database architecture
+
+Dantian interface
+
+Gathering and refinement
+
+Core Qi and Raw Qi
+
+Basic cultivation progression
+
+Persistent activity calculations
+
+Goal: A functional cultivation game.
+
+Phase 2: Character Development
+
+Twelve meridians
+
+Foundation development
+
+Technique books
+
+Breakthroughs
+
+Passive cultivation
+
+Equipment and inventory
+
+Goal: Meaningful character progression.
+
+Phase 3: World Development
+
+Hex-based Wilds
+
+Gathering resources
+
+Resource nodes
+
+Magical beasts
+
+NPCs and quests
+
+Basic crafting
+
+Goal: Give players activities outside meditation.
+
+Phase 4: Multiplayer
+
+Sect membership
+
+Sect contribution
+
+Player profiles
+
+Asynchronous duels
+
+Rankings
+
+Chat and social features
+
+Goal: Establish the persistent multiplayer experience.
+
+Phase 5: Expansion
+
+Player-created sects
+
+Advanced martial arts
+
+Alchemy
+
+Formation crafting
+
+Player economy
+
+Tournaments
+
+Advanced exploration
+
+Dual Circulation
+
+Higher cultivation realms
+
+Goal: Develop the long-term world and player ecosystem.
+
+21. Success Criteria
+
+Dao should be considered successful when the following conditions are met:
+
+Players understand and enjoy the Gather → Refine → Core Qi progression loop.
+
+Cultivation feels like a meaningful process rather than an idle number generator.
+
+Meridian and technique progression provide meaningful specialization.
+
+Wilds exploration provides valuable reasons to leave the cultivation interface.
+
+Sects create meaningful social and progression opportunities.
+
+Duels make martial arts specialization relevant.
+
+Offline progression supports persistent play without creating runaway progression.
+
+The world and economy provide meaningful long-term goals.
+
+New content can be added without rebuilding the core systems.
+
+22. Core Design Summary
+
+Dao is a cultivation-focused PBBG built around four interconnected pillars:
+
+Meditate develops the individual cultivator through Qi gathering, refinement, Dantian progression, meridians, and breakthroughs.
+
+Sect provides organizational progression, knowledge, social interaction, and collective development.
+
+Wilds provides exploration, resources, magical beasts, and discoveries.
+
+Duels provides martial arts combat, competition, and player-versus-player progression.
+
+All four pillars should contribute to the same overall character and world progression.
+
+The central gameplay philosophy is:
+
+Cultivation builds the foundation. Techniques shape the path. Exploration provides opportunity. Martial arts determine how power is used.
+
+Dao should ultimately feel like a persistent world of cultivators rather than a collection of disconnected browser-game systems.

@@ -1,0 +1,945 @@
+DAO — Game Design Document
+Nov 25, 2026 · @Yin
+Vision & Pillars
+DAO is a persistent browser game where one cultivator's life, from a mortal body that is slowly dying to a being able to unseal Heaven, plays out in a shared world that keeps moving while you are away.
+Players act through timers and choices, not twitch input. A short visit sets a seclusion, answers a fate event and checks the market. A long visit plans a breakthrough, a sect war or a secret-realm expedition.
+Design pillars
+• Time is the currency. Every action costs real-time minutes and Years of Life, so planning matters more than clicking speed.
+• Every Dao is a story. Build, choices and relationships combine into a Dao that reads like a web-novel arc and that no two players share.
+• Cultivation is a bargain. Power always costs something: lifespan, Dao Heart stability, karma or a rival's grudge.
+• A world that moves without you. Sects, NPCs and the Heaven Seal change on server clocks, so logging in finds the world altered.
+• Ten minutes is enough, two hours is rewarded. Progress never requires watching a screen; depth is optional.
+Game at a glance
+Aspect
+Decision
+Genre
+Xianxia / wuxia persistent browser game (PBBG), text-and-UI driven with illustrated scenes
+Platforms
+Desktop and mobile browsers; installable PWA; no native app at launch
+Session pattern
+3–5 visits a day of 5–10 minutes; one weekly deep session of 60–120 minutes
+Server model
+Worlds of up to 5,000 active players; each world runs a 12-week Epoch
+Core fantasy
+Rise from mortal to Ascension; build a sect and legacy that outlast your body
+Tone
+Daoist wonder with wuxia grit: contemplative, sometimes ruthless, never grim for its own sake
+Business model
+Free to play; cosmetics, season pass and convenience items; no sale of power
+Audience
+Ages 18–40: xianxia web-novel readers, sim and idle players, PBBG veterans. English first, localization-ready
+Inspirations
+DAO takes sect life from Amazing Cultivation Simulator, build identity from Where Winds Meet and personal destiny from Tale of Immortal, then rebuilds all three as timer-based multiplayer systems.
+Reference games
+Game
+What DAO takes
+What DAO changes
+Amazing Cultivation Simulator (GSQ Games, full release Nov 2020)
+The sect as a home base; disciples with distinct roles; alchemy, forging and formation crafts; feng shui and Qi-vein placement; Qi deviation as a real risk; a slow mystery about a fallen sect
+One cultivator instead of a colony of dozens; no god-view micromanagement. Reviews call its learning curve massive, so DAO hides depth behind simple timers
+Where Winds Meet (Everstone Studio / NetEase, launched Nov 14, 2025)
+Weapon arts plus a separate slot set of Mystic Arts; learning arts by exploring and by studying rival sects; professions beyond fighting (scholar, doctor, musician); player organizations that build reputation; cosmetic-only monetization
+Real-time action combat becomes stance-based exchanges; the real tenth-century setting becomes an original world
+Tale of Immortal (Guigu Studio)
+NPCs with their own families, friends and grudges that run independent of the player; beasts drawn from the Classic of Mountains and Seas; disciples, mentors and a mind-method layer on top of martial skill; fate-driven events
+Events are shared across a server and have public consequences instead of single-player sandbox outcomes
+Idle xianxia games, e.g. Idle Xanxia, Cultivation Legend, Infinite Dao
+Offline progress (one lists up to 48 hours), Dao path choice, rebirth with permanent bonuses, lifespan as a hard clock
+Offline gains are capped and decisions sit inside the waits, so the game is not a number that climbs on its own
+Lessons we are designing around
+• Complexity limits the audience. Amazing Cultivation Simulator's systems are widely described as very complex and in-depth, so DAO caps the visible rules at three timer lanes.
+• Pure idle disappoints. One xianxia incremental developer reports that most praise went to the active parts and most criticism to the idle parts.
+• Dead waiting hurts. Players of an idle xianxia build complained about multi-day travel timers with nothing to do, so every DAO timer carries a small decision or event.
+• Cosmetic-only free play can carry a live game. Where Winds Meet shows that a free wuxia title can launch with monetization limited to cosmetics.
+Novels and texts
+These are design takeaways from the genre, not sourced claims.
+Source
+Design takeaway
+A Record of a Mortal's Journey to Immortality
+Scarcity and caution: every pill, formation and escape route is a calculated bet. Breakthrough items are rare and carry real risk
+Reverend Insanity
+Power has a price and time is a resource. Drives the Years of Life budget and the karma ledger
+Renegade Immortal, I Shall Seal the Heavens
+A Dao is a conviction you pay for; love and loss fuel breakthroughs. Drives Dao Heart events and Dao Companions
+Battle Through the Heavens, Martial Peak
+Clear power ladders, alchemy ranks and tournaments. Drives the realm ladder and Epoch tournament
+Journey to the West, Investiture of the Gods
+A celestial bureaucracy that rewards, punishes and closes gates. Drives the Heaven Court and its Wardens
+Classic of Mountains and Seas
+Strange regions and mythic beasts. Seeds the bestiary and the region list
+Dao De Jing, Zhuangzi
+Softness over strength and non-action as power. Drives the Stillness bonus on seclusion and the Flow stance in combat
+Jin Yong and Gu Long wuxia
+The jianghu code, secret manuals, sect rivalry and honor duels. Drives manuals, reputation and duel etiquette
+Core Loop
+Every DAO visit follows one rhythm: collect what finished, answer one decision, queue the next timers, leave. Longer loops stack on that rhythm and all feed the next breakthrough.
+Three timer lanes
+Each character runs up to three timers at once, one per lane, so progress continues while the player is away.
+Lane
+What it runs
+Output
+Risk
+Cultivate
+Seclusion in a chosen cave, method and depth
+Qi, Insight, Dao Comprehension
+Costs Years of Life; deep seclusion can cause Qi deviation
+Journey
+Missions, travel, exploration, secret realms
+Drops, reputation, Fate Events
+Injury, ambush, karmic debt
+Craft
+Alchemy, forging, formations, spirit herb garden
+Pills, gear, talismans, Craft Mastery
+Failed batches; pill toxicity
+Every finished timer pays out a result. About one timer in three also draws a Fate Event: a 60–120 word scene with two to four choices, each tagged with a Dao Intent (see Cultivation System). This rate is a tuning target.
+Loops
+Loop
+Cadence
+Player actions
+Payoff
+Visit
+5–10 min, 3–5 times a day
+Collect results, answer a Fate Event, requeue three lanes, check sect channel and market
+Steady Qi, items and story beats
+Day
+20–30 min in total
+Sect duty, one async duel, one craft batch, herb garden, the daily Dao Practice (pick one of three Insight cards)
+Contribution points, Mastery, breakthrough progress
+Week
+60–120 min
+Breakthrough attempt, sect war day, weekly Secret Realm, Calamity boss
+Realm advance, rare Dao Fragments, sect rank
+Epoch
+12 weeks
+Seal Cracking events, Great Dao Tournament, Ascension trial
+Legacy points, Hall of Legends entry, rebirth bonuses
+Character Creation
+Creation takes about three minutes and fixes four things: Origin, Spirit Root, Physique and Fate. Together they set the early pace and the first suggested Dao path, never the ceiling.
+1.  Name and look. A name and a modular portrait (hair, robe, mask, scar). All cosmetic.
+2.  Origin. One of six backgrounds.
+3.  Spirit Root. The Heavens roll three roots; the player keeps one and gets one free re-roll of all three.
+4.  Physique. About 1 in 20 characters awakens a Special Physique.
+5.  Fate Card. One of three drawn cards.
+6.  Mortal Years. A five-minute prologue of six choices covering ages 6 to 16. It sets the first Dao Intent values and ends at a sect's gate.
+All numbers below are starting values for tuning.
+Origins
+Can be simple no gatekeep or anything. 
+
+Spirit Roots - probably add ways to change spirit roots?
+A technique's element is its affinity. Arts of an element the character has a root for hit at full power; others take a 25% penalty. Fewer roots mean faster cultivation but fewer full-power elements, so no root is bad.
+Root type
+Chance per roll
+Qi gain
+Full-power elements
+Note
+Heavenly (one element)
+2%
+×1.5
+1
++10 points breakthrough chance
+Dual
+13%
+×1.25
+2
+
+Triple
+35%
+×1.0
+3
+Baseline
+Quad
+30%
+×0.85
+4
+
+Pseudo (all five)
+15%
+×0.7
+5
++20% Insight; never takes an elemental penalty
+Mutant (Ice, Lightning or Wind)
+5%
+×1.2
+1 plus the variant
+Rare arts; +10% Qi deviation risk
+Physiques and Fate Cards - also add ways to change but resets progress or something?
+A Special Physique always carries one boon and one burden.
+• Sword Bone: bonus Edge damage; weak in Guard.
+• Nine-Yin Body: Water Qi surges; takes a cold backlash at every breakthrough.
+• Thunderbirth Vein: Lightning arts at low cost; Qi leaks while the character is idle.
+Fate Cards are one-time story seeds with a public hook:
+• Jade of the Lone Wanderer: a hidden relic that matures at Foundation.
+• Debt of a Past Life: a rival hunts you early and may become an ally by Core.
+• Heaven's Favor: one free re-roll of any breakthrough roll.
+• Demon's Whisper: strong arts at once, but Dao Heart tests arrive early.
+Cultivation System
+Players climb nine Realms by gathering Qi, passing a breakthrough roll and surviving a tribulation, while Years of Life make every long action a bet.
+Five resources
+Resource
+What it is
+Gained by
+Spent or lost by
+Qi
+Progress toward the next breakthrough
+Seclusion, pills, missions
+Breakthroughs, techniques in combat
+Insight
+Comprehension; speeds learning and lifts breakthrough odds
+Dao Practice, events, manuals
+Learning arts and Dao Fragments
+Years of Life
+The lifespan budget
+Breakthroughs, longevity pills
+Seclusion, Journey, injury, failed breakthroughs
+Dao Heart
+Mental stability, 0–100
+Resolved events, Sunken Lotus trials, Dao Companions
+Heart-demon events, betrayal, Qi deviation
+Karma
+A ledger of Merit and Sin
+Choices, aid, kills
+Merit eases tribulations; Sin strengthens them and draws Wardens
+Years of Life
+Years are spent by actions, never by waiting offline, so a player who logs off for a week loses nothing. Reaching zero Years ends the character and starts a rebirth (see Persistent-World Systems).
+Action
+Years spent
+Effect
+Shallow seclusion
+1 per 8-hour block
+Qi ×1.0
+Deep seclusion
+2 per 8-hour block
+Qi ×2.0; 5% Qi deviation chance per block, cut by Dao Heart
+Journey
+About 1 per 12 hours
+Drops, events
+Craft
+0
+The safe lane for casual players
+Heavy injury
+0.5–3
+Lane locked while it heals
+Failed breakthrough
+5–20
+See Breakthrough
+A seclusion left uninterrupted for its full length earns a Stillness bonus of +10% Qi, a nod to the Daoist idea of doing by not doing.
+Nine Realms
+Realms 1–6 are playable from the first Epoch. Realms 7–9 unlock as the Heaven Seal weakens (see Lore). A player at about 25 minutes a day should reach Foundation near day 14 and Golden Core near day 35; the top tenth reach Deity Transformation by day 84.
+#
+Realm
+Stages
+Lifespan cap (years)
+Breakthrough test
+New powers
+1
+Mortal Tempering
+9 layers
+80
+Body Trial: three endurance events
+Martial arts, first sect
+2
+Qi Gathering
+9 layers
+120
+Qi Surge: an Insight check
+Qi arts, Heart Method slot, Major Dao
+3
+Foundation
+4 stages
+200
+Foundation Trial: a three-event gauntlet
+Found a sect, second Craft profession
+4
+Golden Core
+4 stages, Core grade 1–9
+500
+First Lightning Tribulation
+Dao Art slot, spirit beast, Minor Dao
+5
+Nascent Soul
+4 stages
+1,000
+Soul Tribulation
+Second Journey slot, Mystic Art slots
+6
+Deity Transformation
+3 stages
+2,000
+Heart-Demon Tribulation
+Domain: a personal zone in duels and sect wars
+7
+Void Refinement
+3 stages
+4,000
+Void Tribulation
+Hold a Secret Realm key; sect becomes a Holy Land
+8
+Dao Unity
+3 stages
+8,000
+Dao Tribulation
+Dao Law: a world-scale passive
+9
+Tribulation Transcendence
+1 stage
+16,000
+Heaven's Judgment
+Ascension trial
+A breakthrough adds the difference between the old and new lifespan caps to the Years the character has left.
+Breakthrough
+When the Qi bar is full the player may attempt a breakthrough, and the exact success chance is shown first. The base chance falls from 85% at Realm 1 to 20% at Realm 8, and the final chance is clamped between 5% and 95%.
+• Raises the chance: Insight, a matching Spirit Root, breakthrough pills, high Dao Heart, a sect Qi Vein, a Fate Card, Merit.
+• Lowers the chance: pill toxicity, Qi impurity, Sin, low Dao Heart.
+A failure causes Qi deviation: lose 30% of Qi, 5–20 Years, a 6–12 hour heavy injury and 10 Dao Heart. Nothing is permanent before Realm 4.
+From Realm 4 each breakthrough also needs a tribulation: three to nine waves of lightning, each fought as a stance exchange against the Heavens. The player prepares with formations, talismans and protective pills. Tribulations happen in a 24-hour window announced to the whole server, so sect mates can guard the cave and rivals can watch. Dying in a tribulation ends the character but never the account; the target is about 10% deaths at Realm 4 for players who prepared.
+Dao Heart and Dao Intent
+Dao Heart is the mind's stability. Below 40, heart-demon events begin; below 20, Qi deviation risk doubles.
+Dao Intent is who the character is becoming, tracked on three axes from −100 to +100: Mercy–Ruthlessness, Order–Freedom and Bond–Detachment. Fate Event choices push the axes, and combinations unlock Dao Fragments. This replaces a good-versus-evil meter: Righteous and Demonic are factions, not alignments.
+Intent combination
+Example Dao Fragment
+Effect
+Mercy + Bond
+Dao of Shelter
+Healing auras; allies share damage
+Ruthlessness + Freedom
+Dao of the Wolf
+Bonus damage against wounded foes; high Sin cost
+Order + Detachment
+Dao of Stillness
+Doubles the Stillness bonus; fewer but richer events
+Mercy + Freedom
+Dao of the Wandering Cloud
+Faster Journey; clean escapes from ambush
+Dao Paths
+A character picks a Major Dao at Qi Gathering and a Minor Dao at Golden Core. The Major Dao sets the build's identity; the Minor Dao adds a second tool.
+Dao Path
+Identity
+Strongest lane
+Built-in weakness
+Sword
+Burst duelist
+Journey
+Low sustain
+Body
+Durable fighter needing no tools
+Cultivate
+Slow Qi techniques
+Alchemy
+Support and economy
+Craft
+Fragile in duels
+Formation
+Zone control, sect defense, traps
+Craft
+Slow setup
+Beast
+Companions that fight
+Journey
+Beast upkeep
+Gu and Poison
+Attrition and debuffs
+Craft
+Sin cost; many enemies
+Music
+Buffs, crowd control, soul attacks
+Cultivate
+Needs allies
+Fate
+Luck manipulation, rerolls, information
+Journey
+Low direct power
+Martial Arts & Combat
+Combat is a stance-based exchange of up to 12 rounds, fought either as a scripted duel the server resolves or as a live duel, so timer players and active players both have a place.
+Loadout
+Every character fills up to nine slots.
+Slot
+Count
+Role
+Unlocks at
+Heart Method
+1
+Sets the Qi conversion rate and a passive
+Realm 2
+Weapon Art
+1
+The weapon family: sword, spear, fan, twin blades, umbrella or fist
+Realm 1
+Movement Art
+1
+Initiative, dodge range, escape
+Realm 1
+Moves
+3
+The active techniques chosen each round
+Realms 1, 2 and 3
+Dao Art
+1
+A once-per-fight finisher tied to the Major Dao
+Realm 4
+Mystic Arts
+Up to 2
+Odd utility such as soul strikes or weather tricks; also open special Journey options
+Realm 5
+Arts are learned from sect libraries (paid in Contribution), Secret Realms and rival fighters. After any duel the winner has a 15% chance of a Glimpse: a partial copy of one opposing Move that an Insight check can complete.
+Stances
+Every Move carries a stance. Both fighters pick a Move in secret and the stances resolve together. Three basic Moves (Strike, Block, Slip) cost no Qi and are always available.
+Stance
+Beats
+Loses to
+Effect when it wins
+Edge
+Guard
+Flow
+Breaks the guard; +50% damage
+Guard
+Flow
+Edge
+Blocks the counter; refunds some Qi
+Flow
+Edge
+Guard
+Slips the strike and counters
+The same stance on both sides is a clash, won by the fighter with more Qi and Body. Damage per hit is:
+\text{Damage} = P \times \frac{A}{A + D} \times E \times S
+P is the Move's power, A the attacker's attack stat, D the defender's defense stat, E the element multiplier (0.8, 1.0 or 1.25 on the generating and overcoming cycle) and S the stance multiplier (0.6 when beaten, 1.0 neutral, 1.5 when winning).
+Duel modes
+Mode
+How it runs
+Used for
+Timing
+Scripted duel
+Each player sets a Battle Script of up to five if-then rules; the server resolves 12 rounds and shows a replay
+Arena ladder, missions, async challenges
+Seconds; the target need not be online
+Live duel
+Each player picks a Move within 20 seconds per round
+Ranked ladder, tournaments, sworn duels
+Both players online
+Squad battle
+Three to five players fill roles (Vanguard, Striker, Support, Breaker) and each submits a script
+Sect wars, Secret Realms, the weekly Calamity
+Resolves at a set time
+A sample script: if Qi is below 30%, use Guard; if the opponent used Edge twice, use Flow; otherwise use my best Move. Scripts reward reading an opponent's replay history, which keeps timer play skillful.
+Fairness and stakes
+• Realm gaps: each full Realm above grants +35% effective stats. Ladder and open-world PvP only pair fighters within one Realm; PvE has no gap rule.
+• Defeat: a lost duel means a 1–6 hour injury that locks one lane, plus any wager. There is no permadeath in normal PvP.
+• Death Duel: an opt-in fight between sworn enemies at Realm 4 or above, accepted before sect elders. The loser's character dies and is reborn with Legacy. It is the only permanent PvP risk.
+• PvE: beasts from the Classic of Mountains and Seas have tiers and habits that fill in the bestiary as the player fights them. Bosses use multi-phase stance patterns that can be learned.
+• Calamity: a weekly world boss from the Scar with a server-wide damage pool; every squad that contributes shares the reward.
+Sects & Social Systems
+Sects are DAO's social core: nearly every mid-game system, from technique libraries to weekly wars, is unlocked through one.
+Six NPC sects ship at launch so a solo player always has a home. From Foundation, a player may found their own sect with a Sect Token and a Qi Vein Deed.
+Ranks
+Rank
+Requirement
+Privileges
+Outer Disciple
+Join; Realm 1–2
+Mission Hall, basic library, low-tier Qi Vein
+Inner Disciple
+Realm 3 and a Contribution threshold
+Better library, sect craft stations, entry to Vein Wars
+Core Disciple
+Realm 4 and an elder's nomination
+Elder-level manuals, treasury loans, may take disciples
+Elder
+Realm 5; chosen by the Sect Master
+Runs a facility, leads a war squad, sets policy
+Sect Master
+Realm 4 or above; founder or elected
+Diplomacy, treasury, war declarations, appointments
+Facilities
+A sect is levelled from 1 to 9 with pooled Contribution and stones.
+• Qi Vein: a percentage bonus to members' seclusion Qi.
+• Library Pavilion: manuals sold for Contribution.
+• Alchemy Pavilion, Forge and Formation Hall: craft stations with discounts and shared recipes.
+• Mission Hall: a sect-wide board with weekly quotas.
+• Treasury: shared stones, loans and sect shops.
+• Guardian Array: defense during Vein Wars.
+Vein Wars
+Three spirit veins per world are contested every week. Each sect claims one; battles resolve in a two-hour window at the world's prime time. Every participant fights one squad battle or up to three scripted duels for points, and the winning sect holds the vein for a week with +15% Qi for its members.
+Diplomacy has three tools: alliances (up to three sects), non-aggression pacts and tribute. A war needs 48 hours' notice. No player is ever attacked while offline. All PvP is scheduled, opt-in or fought at a flagged event.
+Bonds
+• Master and Disciple: a Realm 4+ player may take up to three disciples of Realm 1–3. The master receives 5% of the disciple's seclusion Qi as tribute; both earn Legacy points when the disciple breaks through.
+• Dao Companions: two players take a vow for a +15% Qi bonus when secluded in the same cave and a shared Dao Heart buffer. Either can end it after a cooldown, at a Dao Heart cost.
+• Oaths and grudges: public vows carry a Dao Heart penalty if broken. A grudge list turns rivals into revenge missions.
+• Sworn siblings: three players share a small stat bonus, a nod to wuxia brotherhoods.
+Living NPCs
+About 300 named NPCs per world have goals, traits and relationships, and the World Director simulates them every hour. They take missions, break through, marry, quarrel and die, and the Rumor Board reports the news (for example, an elder reaching Nascent Soul). Players can gift, recruit, mentor under or assassinate them. This idea comes from the independent NPC lives in Tale of Immortal.
+Safety and moderation
+Block, mute and report tools ship at alpha. Sect masters get moderation controls, chat filters are on by default, and repeat offenders lose access to world chat before they lose the account.
+World & Exploration
+The Xuanhuang Continent is a graph of nine regions and about a hundred nodes, where travel is a timer and every node has its own Qi density, danger tier and event pool.
+Regions
+Launch covers regions 1–4 and the Secret Realms; the rest arrive with later Epochs.
+#
+Region
+Realms
+Character
+Key content
+1
+Dayan Plains
+1–2
+Farmland, walled cities and mortal politics under the Dayan Court
+Starting area, tournaments, markets, body trials
+2
+Azure Cloud Range
+2–4
+Floating peaks and thick Qi; home of the Righteous sects
+Sect trials, sword mounts, Foundation gauntlet
+3
+Bloodmist Marshes
+2–5
+Poison fog, Gu nests and Demonic halls
+Forbidden arts, black market, bounty board
+4
+Thousand-Beast Forest
+3–5
+Beast tribes and herb valleys drawn from the old bestiaries
+Taming, herb gardens, tier-3 beast hunts
+5
+Ashen Desert
+4–6
+Dunes over the sunken Lotus Monastery and older ruins
+Heart-demon trials, relics, buried formations
+6
+Frostwind Peaks
+4–6
+Hermit ancients, ice and lightning mutants
+Mutant-root arts, Core tribulation sites
+7
+Nineveil Isles
+5–7
+Island chain of merchant fleets and sea sects
+Treasure ships, the Ten Thousand Treasure Pavilion, sea beasts
+8
+The Scar
+6–9
+The crack in the Heaven Seal, where Dao Fragments fall like meteors
+Wardens, the Calamity, the Epoch finale
+9
+Secret Realms
+Varies
+Pocket worlds opened by keys on a weekly rotation
+Five-room runs, first-clear Dao Fragments
+Nodes and travel
+Each node has a Qi density from 1 to 9 (which scales seclusion Qi), a danger tier, a resource pool of herbs and ore, an event pool and a controlling faction.
+Travel is a timer of 5 minutes to 2 hours. A journey may halt at a fork: a short choice that sends a push notification, so travel is never dead waiting. A Journey lane can also wander a node, which rolls its event pool for drops and Fate Events.
+Secret Realms
+Each week a few pocket worlds open. A run is five rooms: three event rooms, an elite fight and a boss. Parties of one to four queue, each member picks a role and a script, and the run resolves at a set time. The first clear of each realm in an Epoch awards a Dao Fragment. Keys come from sect missions and Rifts.
+Rifts
+A Rift is a world event that opens on one node for 30 minutes to 2 hours: a beast tide, a falling Dao Fragment or a Warden patrol. Players race to claim it, and only contested Rifts flag players for PvP.
+Lore & Worldbuilding
+Almost ten thousand years ago Heaven sealed its gates and the Great Dao shattered into Fragments; DAO's story is the slow breaking of that seal, and every player is a Seedbearer who carries one Fragment.
+Cosmology
+• Three realms: Heaven (the Nine Heavens, run by the Celestial Court), Xuanhuang (the world of mortals and cultivators) and the Yellow Springs (where the dead wait for rebirth).
+• Qi: the breath of the world. It once flowed freely down from Heaven through the Veins and has thinned since the Closing. Spirit stones are crystallized Qi.
+• The Great Dao: once a single whole truth, now 9,999 Fragments. A Fragment that lodges in a body, beast, relic or mountain becomes a Dao Seed. A character's Seed awakens at Qi Gathering, which is when the Major Dao is chosen.
+History
+The present is Closing Year 9,990.
+Era
+Span
+What happened
+The Wild Dawn
+Before the Open Heaven
+Qi ran unchecked, beasts and primordial spirits ruled, and the first humans learned to breathe it
+The Open Heaven
+Before the Closing
+The gates of the Nine Heavens stood open, Sage-Emperors ascended and ten thousand sects flourished
+The Closing War
+Closing Year 0
+The Celestial Court banned mass ascension. The Sage-Emperors rebelled and lost; the gates were sealed and the Great Dao broke
+The Silent Age
+Closing Years 1–9,950
+Nobody ascends, Qi thins, and sects turn inward to fight over veins and relics while the Wardens patrol
+The Cracking
+Closing Year 9,951 onward
+The Seal weakens, the Scar opens and Dao Seeds begin to awaken. DAO begins here
+Factions
+The six sects are joinable at launch.
+Faction
+Type
+Seat
+Belief
+Role in play
+Azure Cloud Sword Pavilion
+Righteous sect
+Azure Cloud Range
+The sword protects order; rules come before ambition
+Sword and Body paths, strict ranks
+Qingxu Daoist Hall
+Righteous sect
+Azure Cloud Range
+Balance and restraint; alchemy and formations as stewardship
+Alchemy and Formation paths
+Blood Lotus Hall
+Demonic sect
+Bloodmist Marshes
+Freedom through power; sacrifice is currency
+Gu, Poison and Beast paths
+Yellow Springs Court
+Demonic sect
+Beneath the Marshes
+Death is a door; the dead can be bargained with
+Music and Fate paths, soul arts
+Sunken Lotus Monastery
+Neutral sect
+Ashen Desert
+Heart over strength; keeps a Dao Fragment hidden
+Body Dao, Dao Heart trials
+Thousand-Beast Lodge
+Neutral sect
+Thousand-Beast Forest
+Coexistence with beasts
+Beast Dao
+Ten Thousand Treasure Pavilion
+Merchant guild
+Nineveil Isles
+Everything has a price, secrets included
+Auctions, information, neutral mediator
+Dayan Court
+Mortal empire
+Dayan Plains
+Cultivators are subjects and pay the Levy
+Taxes, bounties, mortal quests
+Heaven Wardens
+Antagonist
+The Scar
+The Seal must hold at any cost
+Raid bosses; hunt unsealed Seedbearers
+The central mystery
+The story runs in three acts across roughly six Epochs.
+1.  The Seal (Epochs 1–2). The Wardens hunt Seedbearers, and Heaven looks like a tyrant.
+2.  The Fragments (Epochs 3–4). The Fragments turn out to be shards of a living will, and some want to rejoin. The Sunken Lotus Monastery knows more than it says.
+3.  The Hollow (Epochs 5–6). Heaven closed its gates to wall off the Hollow, a void that devoured the upper Heavens. The Seal is the only thing holding it back.
+The finale is a server-wide Choice, weighted by each player's contribution to the Seal:
+• Open the Gate: many can ascend, and the Hollow may follow.
+• Re-seal it: the world is safe, and ascension ends for another age.
+• Shatter it: every Seedbearer keeps their own Dao; Heaven ends and power spreads.
+The winning outcome defines the next Age's world, Realms 10 and above, and the rules of cultivation.
+Themes
+• A Dao is a conviction you pay for.
+• Power is a loan against time.
+• Heaven is a bureaucracy, not a god.
+• Righteous and Demonic are both failing institutions; neither side is clean.
+• Mortals matter, and the Dayan Plains are not just a tutorial.
+How lore reaches players
+• Chronicles: authored chapters, one a week during an Epoch, each a three-to-four-minute read.
+• Fate Events: procedural scenes assembled from tagged parts so no two players read the same story.
+• NPC arcs: rivals, mentors and lovers with long goals that surface through the Rumor Board.
+• Items and bestiary: flavor text that holds clues to the mystery.
+Economy & Crafting
+DAO's economy runs on one tradable currency, deliberate sinks and soulbound top-tier gear, so stones keep their value while every Epoch still feels like a living market.
+Currencies
+Currency
+Role
+Earned by
+Spent on
+Tradable
+Spirit Stones
+Base money in four grades (low, mid, high, top); 100 of one grade equals 1 of the next
+Missions, drops, selling goods
+Pills, materials, fees
+Yes
+Contribution
+Sect currency
+Sect duties, Vein Wars
+Manuals, facilities, sect shop
+No
+Merit and Sin
+Karma ledger
+Choices, aid, kills
+Not spent; it shifts tribulations and Warden attention
+No
+Heaven Jade
+Premium currency
+Purchase, plus a small weekly trickle from play
+Cosmetics, convenience items, season pass
+No, and it never converts to stones
+Faucets and sinks
+The stone supply entering each world is planned and measured every week.
+• Faucets: missions, creature drops, NPC buyback at a capped daily volume, Qi Vein dividends to sects, event rewards.
+• Sinks: breakthrough costs, crafting materials and station fees, an auction tax of 5% plus a listing fee, sect upkeep, injury treatment, array upkeep and Dao Heart repair.
+• The Court Levy: the Dayan Court takes a small progressive share of any stones held above a Realm-based threshold at each solar term. It stops hoarding and gives a lore reason for a sink.
+Inflation controls: top-tier gear soulbinds when it awakens; pill toxicity blocks pill spam; high-value trades have daily caps and are logged; NPC shop prices follow bands tied to the world's stone supply.
+Crafting professions
+Every profession has Mastery from 1 to 9, which gates recipes and raises success rates. Recipes are found by experimenting with materials, and the first discoverer on a world is named in the recipe and gets a Hall plaque.
+Profession
+Makes
+Key mechanic
+Alchemy
+Pills: healing, breakthrough, longevity, buffs
+Grades from Inferior to Perfect; each pill adds toxicity, which lowers breakthrough odds until purged
+Forging
+Weapons and armor
+Weapons awaken, soulbind and grow with their owner; durability decays
+Formation
+Sect arrays, trap arrays, cave boosts
+Arrays are built in sets and need upkeep stones each solar term
+Talisman
+Single-use scrolls: attack, escape, tribulation shields
+Cheap and fast, with a success chance
+Herb Garden
+Spirit herbs
+Plots grow in real time; soil quality matters
+Mining and Gathering
+Ore and materials
+Done during Journey timers, not a lane of its own
+Markets
+• Treasure Pavilion Auction: 48-hour listings with a price history for each item.
+• Direct trade: free between sect mates, with daily caps.
+• NPC shops: sell essentials at banded prices and buy back at a low fixed rate.
+• Bounty Board: players post commissions such as craft requests, escorts and hunts, paid from escrow.
+Persistent-World Systems
+The world runs on server clocks a player cannot pause: lane timers, a 12-week Epoch split into 24 solar terms, and a Heaven Seal that weakens as the whole server plays.
+Timers and offline play
+Timers are stored as end timestamps, not ticks. The server resolves a lane when the player returns, or when the timer ends if a push notification is due.
+• Longest single timer: 12 hours for Cultivate, 4 for Journey, 8 for Craft.
+• Queues: from Realm 3 a lane can queue two timers back to back, which covers a workday and a night's sleep.
+• No pile-up: nothing accrues beyond the queued timers, so a week offline is not a week of free progress.
+• Notifications: web push for a finished timer, a fork on a journey, a Tribulation Window and a Vein War start. Quiet hours are set by the player.
+Each world belongs to a home region (Asia, Europe or the Americas) so prime-time windows suit its community.
+The Epoch
+An Epoch lasts 12 weeks. The world and the Heaven Seal carry over between Epochs; characters reincarnate.
+Weeks
+Phase
+What the server sees
+1–2
+Awakening
+New characters get a catch-up boost; the Chronicle's act opens
+3–6
+Rising
+Sects form, Vein Wars begin, first Secret Realms open
+7–10
+Seal Cracking
+Rifts multiply, Wardens appear in the Scar, tribulations peak
+11
+Tribulation Month
+Two Tribulation Windows a week; Calamity bosses grow stronger
+12
+Great Dao Tournament
+Brackets per Realm band, Chronicle finale, Epoch rewards, then reincarnation
+Solar terms
+The Epoch's 84 days divide into the 24 solar terms of the Chinese calendar, each lasting 3.5 days. Every term applies a world-wide modifier, so the calendar changes what is worth doing.
+Term
+Modifier
+Awakening of Insects (Jingzhe)
+Wood Qi +20%; herb gardens grow 20% faster
+Grain Rain (Guyu)
+Water arts +10%; alchemy yield +5%
+Summer Solstice (Xiazhi)
+Fire arts +15%; Qi deviation chance +5 points
+Frost's Descent (Shuangjiang)
+Metal arts +10%; Journey timers 10% longer
+The Heaven Seal
+The Seal is a server-wide meter that starts at 100%. Warden kills, Fragment completions, Calamity clears and successful tribulations lower it. The target is a drop of 15–20% per Epoch, so the Gate opens in about Epoch 6. Realm 7 opens below 70%, Realm 8 below 40% and Realm 9 with the Ascension trial below 15%.
+Rebirth and Legacy
+A character is reborn when its Years run out, when it dies in a tribulation or Death Duel, and for everyone at the end of an Epoch. Each rebirth awards Legacy points that the player spends on:
+• carrying one mastered technique into the next life at 50% strength;
+• keeping one soulbound relic;
+• Past-life Memory: +5% Insight per rebirth, up to five times;
+• a better tier of Fate Card draw and extra Origin options;
+• a Hall of Legends entry for the run.
+Player-founded sects survive reincarnation. If a Sect Master is gone, the highest-ranked active member inherits the seat, and facilities keep half their levels.
+Catch-up
+A player joining after week 2 gains a Fateful Latecomer Qi bonus of up to +50%, shrinking as they approach the world's median Realm. Mentors earn Legacy points for guiding newcomers, so veterans are rewarded for pulling players up.
+The World Director
+One scheduler owns everything the world does by itself: solar-term changes, hourly NPC life, Rifts, the weekly Calamity, Vein Wars, Warden patrols and the Rumor Board.
+UI/UX & Art Direction
+DAO's interface is an ink-and-paper scroll that shows one decision at a time and works one-handed on a phone.
+Screens
+On mobile a bottom bar holds five tabs and the character sheet is a drawer. On desktop the three lanes sit side by side with chat and the Rumor Board in a right rail.
+Screen
+What it holds
+Home Scroll
+Three lane cards with progress rings, a Collect All button, the current Fate Event and today's Dao Practice. A five-minute visit lives here
+Journey
+An ink-style node map, forks, Rifts and travel timers
+Craft
+Stations, recipes, the herb garden and a batch queue
+Sect
+Roster, Mission Hall, facilities, war room and sect chat
+World
+Rumor Board, leaderboards, Hall of Legends and Chronicles
+Cultivation controls (cave, method, depth, Years, Qi, Dao Heart and exact breakthrough odds) live on the Home Scroll's first lane card so the core action is never more than one tap away.
+Principles
+• One decision per card. No more than three choices on a phone.
+• Plain numbers. Every chance and cost is shown before the player commits.
+• No dead ends. Any timer screen offers one useful action.
+• Accessible by default. Scalable text, high-contrast and reduced-motion modes, color-blind-safe element icons (shape plus color) and screen-reader labels on event cards.
+• Localization-ready. Every string is keyed from day one; English ships first.
+• Fast onboarding. First seclusion, first Fate Event and first breakthrough within 20 minutes.
+Art and audio
+• Ink-wash base: charcoal strokes on rice-paper texture, with one accent color per season of the solar-term calendar (jade, vermilion, gold, indigo).
+• Modular portraits: layered hair, robe, mask and aura, so about 40 parts give well over a hundred looks.
+• Seal-stamp buttons and brush-stroke progress rings. Animation stays light (CSS and Lottie); no heavy video.
+• Scene vignettes: one illustration per region and per Fate Event family, reused with weather and time-of-day filters.
+• Audio: guqin and bamboo-flute loops with an ambient layer per lane. All optional.
+• Voice: concise, literary and lightly dry. Event text runs 60–120 words.
+Monetization & Fairness
+DAO is free to play and sells expression and convenience, never breakthrough power: a player who spends nothing can reach every Realm and every Ascension trial.
+What is sold
+Product
+Examples
+Rule
+Cosmetics
+Robes, sword-light trails, cave decor, sect banners, titles, portrait frames
+Never changes stats
+Season pass (Heaven's Path)
+A 12-week track with a free lane and a premium lane
+Premium lane is cosmetic plus Heaven Jade refunds
+Convenience
+Auto-requeue, bulk collect, extra storage and auction slots, name changes
+Saves clicks; adds no Qi, stats or extra timers
+Supporter pack
+Founder title, cosmetic set
+One-time, early supporters only
+Hard rules
+• Stones, Qi, pills, breakthrough items, Dao Fragments and extra lanes are never sold.
+• Extra timer slots and queue depth are earned by Realm and sect upgrades, not bought.
+• Randomized cosmetics publish their odds, and no randomized item carries power.
+• Heaven Jade is never tradable and never converts to stones.
+• Spending limits and parental controls are available. The target audience is adults.
+Planning targets
+These are assumptions to test in alpha, not market facts.
+Metric
+Target
+Day-1 retention
+40%
+Day-7 retention
+20%
+Day-30 retention
+10%
+Paying share of players
+3–5%
+Visits per active day
+3.5
+Technical Architecture & Live Ops
+DAO runs as a server-authoritative web app where every timer is a database row with an end timestamp, so the server only works when a player acts or a world clock fires.
+Stack
+Layer
+Choice
+Why
+Client
+TypeScript and React as an installable PWA with a service worker
+One codebase for desktop and mobile browsers; web push for timers
+API
+Node.js (NestJS) with REST and WebSocket
+Live duels and chat need sockets; most actions are plain requests
+Data
+PostgreSQL for accounts, characters, items and the ledger; Redis for queues, rate limits, live-duel state and leaderboards
+Strong consistency for money and items; fast temporary state
+Jobs
+A scheduler (BullMQ on Redis) for world clocks; lane timers resolve lazily on read
+No per-player ticking, so cost follows actions, not player count
+Content
+Techniques, items, events and NPCs as versioned JSON or YAML, validated in CI
+Designers and writers ship content without code changes
+Hosting
+Containers in one cloud region per world group, managed Postgres, a CDN for art
+Simple to run; a new world is a new stack
+Server rules
+• Server-authoritative: the client sends intents; the server validates them and rolls every random result.
+• Idempotent actions: each request carries a key, so a double tap never double-spends.
+• Ledger: every change to a currency or item writes an append-only row for audits and rollbacks.
+• Replayable combat: each duel is deterministic from a stored seed, so any fight can be re-run and checked.
+• Abuse controls: rate limits and bot checks on trade, chat and arena challenges; device and IP signals link multiple accounts and cap trades between them.
+Design targets
+These are assumptions for sizing, to be checked in alpha.
+• 5,000 active players per world, with about 500 concurrent at peak.
+• API p95 latency under 200 ms.
+• A finished timer that triggers a notification resolves within 5 seconds.
+• Daily backups with 15-minute point-in-time recovery.
+Live operations
+• Cadence: content drops on Wednesdays (new Fate Events, a Secret Realm rotation, balance patch); Vein Wars on the weekend.
+• Economy dashboard: weekly stone supply, price indexes, wealth concentration, faucet-to-sink ratio, and alerts on duplication patterns.
+• Combat simulator: a nightly run of simulated duels across all Dao paths, flagging any path whose win rate against the field leaves a 45–55% band.
+• Moderation: a report queue, chat tools and a sanctions log.
+• Privacy: data export and deletion on request, and region-appropriate consent handling.
+Roadmap, MVP & Risks
+The MVP is one world with Realms 1–3, three Dao paths and the three timer lanes, built by a small team in about six months and grown afterwards in Epoch-sized drops.
+The plan assumes a team of five: one designer-writer, two full-stack engineers, one artist and one part-time QA and community lead. Dates assume a start in December 2026.
+Roadmap
+Each bar is a phase and each diamond a gate; the dashed line marks the launch date.
+Three gates decide whether the next phase starts:
+• Gate 1, loop test (Jan 29, 2027): at least 7 of 10 testers ask to keep playing after three days.
+• Gate 2, retention (Apr 23, 2027): day-7 retention of at least 20% in closed alpha.
+• Gate 3, launch go/no-go (Jul 23, 2027): four weeks of a stable economy with no open duplication exploits.
+Scope by phase
+Content counts are plan numbers.
+Area
+Closed alpha
+Open beta (Epoch 0)
+Launch (Epoch 1)
+Realms
+1–3
+1–4
+1–6
+Dao paths
+Sword, Body, Alchemy
+Adds Formation and Beast
+All eight
+Regions
+Dayan Plains, Azure Cloud Range
+Adds Bloodmist Marshes
+Adds Thousand-Beast Forest and Secret Realms
+Sects
+Three NPC sects
+Six NPC sects; player sects
+Vein Wars
+Combat
+Scripted duels, arena ladder
+Live duels
+Squad battles, the Calamity
+Economy
+Stones, auction
+Crafting, Contribution
+Court Levy, Bounty Board
+Content
+40 Fate Events, 60 arts
+120 events, 150 arts
+250 events, 300 arts
+Risks
+Risk
+Likelihood
+Impact
+Mitigation
+Inflation, duplication and real-money trading
+High
+High
+A ledger for every change, sinks, trade caps, the Court Levy, an economy dashboard
+Multi-accounting and bots
+High
+Medium
+Device and IP signals, trade limits between linked accounts, bot checks on trade and arena
+Content burn
+High
+High
+A tagged event grammar, content as data files, each Chronicle chapter planned eight weeks ahead
+Idle fatigue
+Medium
+High
+A decision inside every wait, active duel modes, no pile-up of offline gains
+Dao path imbalance
+Medium
+Medium
+Nightly combat simulator and data-driven hot fixes
+Niche art supply
+Medium
+Medium
+A modular ink-wash kit and core art commissioned before alpha. One indie developer says themed xianxia art is hard to find
+Scope creep
+High
+High
+Anything not in the phase table is cut
+Retention across Epoch resets
+Medium
+High
+Legacy meta-progress, the catch-up bonus and persistent sects
+Open questions
+• Epoch reset or persistent characters? This document assumes an Epoch with reincarnation and Legacy. A persistent world needs a different catch-up plan.
+• The name. "DAO" overlaps with the crypto term for decentralized organizations, so search and store listings will be noisy. Consider a subtitle such as "DAO: Heaven's Seal" and a trademark check.
+• Ads. Rewarded ads on the web build are assumed off. Decide before beta.
+• Open-world PvP. This document limits PvP to arenas, wars, Death Duels and flagged Rifts.
+• Second language after English.
+• Team and budget. The plan assumes five people.
